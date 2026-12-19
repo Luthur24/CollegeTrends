@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   
   <!-- Primary SEO -->
   <title>CollegeTrends - Global Academic Social Network for Higher Institutions.</title>
@@ -85,7 +85,7 @@ body{background:#080808;color:#f0f0f0;font-family:'Syne',sans-serif;overflow-x:h
 .cursor-grow #cur-ring{width:56px;height:56px;border-color:rgba(255,255,255,.7)}
 #loader{position:fixed;inset:0;background:#000;z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.5rem;transition:opacity .7s ease 1.3s,visibility .7s ease 1.3s}
 #loader.done{opacity:0;visibility:hidden}
-.ld-logo{font-family:var(--serif);font-size:clamp(3rem,8vw,7rem);font-weight:600;color:#fff;letter-spacing:-.02em;opacity:0;animation:ldIn 1.2s cubic-bezier(.16,1,.3,1) .1s forwards}
+.ld-logo{font-family:var(--serif);font-size:clamp(2rem,6vw,4rem);font-weight:600;color:#fff;letter-spacing:-.02em;opacity:0;animation:ldIn 1.2s cubic-bezier(.16,1,.3,1) .1s forwards}
 .ld-bar{width:120px;height:1px;background:#1a1a1a;position:relative;overflow:hidden}
 .ld-bar::after{content:'';position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left;animation:ldBar 1s ease .4s forwards}
 @keyframes ldIn{0%{opacity:0;transform:translateY(24px) scale(.96)}100%{opacity:1;transform:none}}
@@ -99,7 +99,10 @@ nav.scrolled{background:rgba(8,8,8,.9);backdrop-filter:blur(14px);-webkit-backdr
 .nav-links{display:flex;gap:2.2rem;list-style:none}
 .nav-links a{color:var(--muted);text-decoration:none;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;transition:color .2s}
 .nav-links a:hover{color:#fff}
-.nav-cta{background:#fff;color:#000;border:none;padding:.65rem 1.5rem;font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:none;transition:transform .2s,box-shadow .2s}
+.nav-cta{background:#fff;color:#000;border:none;border-radius:8px;padding:.65rem 1.5rem;font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:none;transition:transform .2s,box-shadow .2s}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.nav-cta-ghost{background:transparent;color:#fff;border:1px solid #333}
+.nav-cta-ghost:hover{border-color:#fff;box-shadow:none}
 .nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(255,255,255,.12)}
 .hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:none;padding:4px}
 .hamburger span{display:block;width:22px;height:1.5px;background:#fff;transition:transform .3s,opacity .3s}
@@ -108,27 +111,27 @@ nav.scrolled{background:rgba(8,8,8,.9);backdrop-filter:blur(14px);-webkit-backdr
 .hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-4px)}
 .mob-menu{display:none;position:fixed;inset:0;background:#000;z-index:3090;flex-direction:column;align-items:center;justify-content:center;gap:1.5rem}
 .mob-menu.open{display:flex}
-.mob-menu a{font-family:var(--serif);font-size:clamp(2rem,7vw,3.5rem);font-weight:600;color:#fff;text-decoration:none;opacity:0;transform:translateY(16px);transition:opacity .3s,transform .3s}
+.mob-menu a{font-family:var(--serif);font-size:clamp(1.5rem,6vw,2.2rem);font-weight:600;color:#fff;text-decoration:none;opacity:0;transform:translateY(16px);transition:opacity .3s,transform .3s}
 .mob-menu.open a{opacity:1;transform:none}
 .mob-menu.open a:nth-child(1){transition-delay:.08s}
 .mob-menu.open a:nth-child(2){transition-delay:.13s}
 .mob-menu.open a:nth-child(3){transition-delay:.18s}
 .mob-menu.open a:nth-child(4){transition-delay:.23s}
 .mob-menu.open a:nth-child(5){transition-delay:.28s}
-#hero{min-height:100vh;padding:11rem 5% 6rem;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;position:relative;overflow:hidden}
+#hero{min-height:100vh;padding:9rem 5% 5rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;position:relative;overflow:hidden}
 .hero-grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:72px 72px;pointer-events:none;z-index:0}
 .hero-grid-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 20% 50%,transparent 40%,#080808 100%)}
 .hero-left{position:relative;z-index:2}
 .hero-tag{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);border:1px solid var(--border);display:inline-flex;align-items:center;gap:.5rem;padding:.38rem .85rem;margin-bottom:2rem;opacity:0;transform:translateY(16px);animation:fadeUp .6s ease 1.7s forwards}
 .hero-tag::before{content:'';width:6px;height:6px;background:#fff;border-radius:50%;animation:blink 1.6s infinite}
-h1.hero-h{font-family:var(--serif);font-size:clamp(3.2rem,6.5vw,6.5rem);font-weight:600;line-height:1.04;letter-spacing:-.025em;color:#fff;margin-bottom:1.6rem}
+h1.hero-h{font-family:var(--serif);font-size:clamp(2rem,4vw,3.6rem);font-weight:600;line-height:1.1;letter-spacing:-.025em;color:#fff;margin-bottom:1.6rem}
 .hero-h .hl{display:block;overflow:hidden}
 .hero-h .hl span{display:block;opacity:0;transform:translateY(105%);animation:lineUp .8s cubic-bezier(.16,1,.3,1) forwards}
 .hero-h .hl:nth-child(1) span{animation-delay:1.8s}
 .hero-h .hl:nth-child(2) span{animation-delay:1.9s}
 .hero-h .hl:nth-child(3) span{animation-delay:2.05s}
 @keyframes lineUp{to{opacity:1;transform:translateY(0)}}
-.hero-sub{font-size:.95rem;color:var(--muted);line-height:1.75;max-width:440px;margin-bottom:1rem;opacity:0;animation:fadeUp .6s ease 2.25s forwards}
+.hero-sub{font-size:.9rem;color:var(--muted);line-height:1.7;max-width:420px;margin-bottom:1rem;opacity:0;animation:fadeUp .6s ease 2.25s forwards}
 .hero-tw{font-family:var(--mono);font-size:.9rem;color:#fff;margin-bottom:2.5rem;height:1.5rem;opacity:0;animation:fadeUp .5s ease 2.4s forwards}
 .tw-text::after{content:'|';animation:cur .65s step-end infinite;color:rgba(255,255,255,.5)}
 @keyframes cur{50%{opacity:0}}
@@ -144,67 +147,45 @@ h1.hero-h{font-family:var(--serif);font-size:clamp(3.2rem,6.5vw,6.5rem);font-wei
 .img-mosaic img:hover{filter:grayscale(40%) contrast(1.05) brightness(1)}
 .img-tall{grid-column:1/span 2;height:240px}
 .img-sq{height:190px}
-.hero-chip{position:absolute;background:#fff;color:#000;padding:.48rem .9rem;font-family:var(--mono);font-size:.68rem;font-weight:500;display:flex;align-items:center;gap:.5rem;white-space:nowrap}
-.chip-a{top:-1rem;right:-1rem;animation:chipFloat 3.2s ease-in-out infinite}
-.chip-b{bottom:1.5rem;left:-1.5rem;animation:chipFloat 3.2s ease-in-out 1.6s infinite}
-@keyframes chipFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 .marquee-wrap{border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:.9rem 0;overflow:hidden;background:var(--bg2)}
 .marquee-inner{display:flex;gap:3rem;white-space:nowrap;animation:marquee 28s linear infinite;width:max-content}
 .marquee-inner span{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:1.2rem}
 .marquee-inner span::after{content:'·';color:#fff;font-size:1.1rem}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-#stats{padding:5rem 5%;display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--border)}
-.stat{padding:3rem 2rem;border-right:1px solid var(--border);text-align:center;position:relative;overflow:hidden;transition:background .25s}
-.stat:last-child{border-right:none}
-.stat:hover{background:var(--bg2)}
-.stat::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .4s}
-.stat:hover::after{transform:scaleX(1)}
-.stat-n{font-family:var(--serif);font-size:clamp(2.6rem,4.5vw,4.2rem);font-weight:600;color:#fff;display:block}
-.stat-l{font-family:var(--mono);font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-top:.4rem;display:block}
 .sec-tag{font-family:var(--mono);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem;display:block}
-.sec-title{font-family:var(--serif);font-size:clamp(2rem,4vw,3.6rem);font-weight:600;color:#fff;line-height:1.08;letter-spacing:-.02em}
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:4rem;border-bottom:1px solid var(--border);padding-bottom:2rem}
+.sec-title{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.4rem);font-weight:600;color:#fff;line-height:1.08;letter-spacing:-.02em}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:3rem;border-bottom:1px solid var(--border);padding-bottom:1.5rem}
 .sec-count{font-family:var(--mono);font-size:.72rem;color:var(--muted);letter-spacing:.1em}
-#features{padding:8rem 5%}
+#features{padding:5rem 5%}
 .feat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--border)}
-.feat-card{background:var(--bg);padding:3rem;transition:background .25s;position:relative;overflow:hidden}
+.feat-card{background:var(--bg);padding:2.2rem;transition:background .25s;position:relative;overflow:hidden}
 .feat-card:hover{background:var(--surface)}
 .feat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .45s}
 .feat-card:hover::before{transform:scaleX(1)}
 .feat-num{font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.1em;margin-bottom:1.5rem;display:block}
-.feat-ico{font-size:2rem;margin-bottom:1rem;display:block}
-.feat-title{font-family:var(--serif);font-size:1.7rem;font-weight:600;color:#fff;margin-bottom:.7rem;line-height:1.2}
-.feat-text{color:var(--muted);font-size:.88rem;line-height:1.75}
-#how{padding:8rem 5%;background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:4rem}
-.step{border:1px solid var(--border);padding:2.5rem;position:relative;transition:border-color .3s,transform .3s}
+.feat-ico{font-size:1.6rem;margin-bottom:1rem;display:block}
+.feat-title{font-family:var(--serif);font-size:1.3rem;font-weight:600;color:#fff;margin-bottom:.7rem;line-height:1.2}
+.feat-text{color:var(--muted);font-size:.85rem;line-height:1.7}
+#how{padding:5rem 5%;background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3rem}
+.step{border:1px solid var(--border);padding:1.8rem;position:relative;transition:border-color .3s,transform .3s}
 .step:hover{border-color:#fff;transform:translateY(-5px)}
-.step-n{font-family:var(--serif);font-size:4.5rem;font-weight:600;color:rgba(255,255,255,.06);position:absolute;top:.8rem;right:1.2rem;line-height:1;pointer-events:none}
-.step-title{font-family:var(--serif);font-size:1.45rem;font-weight:600;color:#fff;margin-bottom:.7rem}
-.step-text{color:var(--muted);font-size:.88rem;line-height:1.7}
-#about{padding:8rem 5%;display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center;border-bottom:1px solid var(--border)}
+.step-n{font-family:var(--serif);font-size:3rem;font-weight:600;color:rgba(255,255,255,.06);position:absolute;top:.8rem;right:1.2rem;line-height:1;pointer-events:none}
+.step-title{font-family:var(--serif);font-size:1.15rem;font-weight:600;color:#fff;margin-bottom:.7rem}
+.step-text{color:var(--muted);font-size:.84rem;line-height:1.65}
+#about{padding:5rem 5%;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;border-bottom:1px solid var(--border)}
 .about-img-wrap{position:relative}
-.about-img-wrap img{width:100%;height:520px;object-fit:cover;filter:grayscale(100%) contrast(1.1);display:block}
+.about-img-wrap img{width:100%;height:420px;object-fit:cover;filter:grayscale(100%) contrast(1.1);display:block}
 .about-caption{position:absolute;bottom:0;left:0;right:0;background:#fff;color:#000;padding:1rem 1.5rem;font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase}
 .about-text{display:flex;flex-direction:column;gap:1.1rem}
-.about-text p{color:var(--muted);font-size:.92rem;line-height:1.8}
+.about-text p{color:var(--muted);font-size:.88rem;line-height:1.7}
 .about-text p strong{color:#fff;font-weight:600}
 .about-text .sec-title{margin-bottom:1rem}
-#testimonials{padding:8rem 5%;background:var(--bg2);border-top:1px solid var(--border)}
-.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);margin-top:4rem}
-.testi{background:var(--bg2);padding:2.5rem;transition:background .25s}
-.testi:hover{background:var(--surface)}
-.testi-q{font-family:var(--serif);font-size:1.15rem;font-style:italic;color:#fff;line-height:1.65;margin-bottom:1.5rem}
-.testi-author{display:flex;align-items:center;gap:.8rem}
-.testi-av{width:42px;height:42px;border-radius:50%;object-fit:cover;filter:grayscale(100%);border:1px solid var(--border)}
-.testi-name{font-weight:700;font-size:.82rem;color:#fff;display:block;margin-bottom:.15rem}
-.testi-role{font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.04em}
-#signup{padding:8rem 5%;border-top:1px solid var(--border);display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:start}
-.signup-left p{color:var(--muted);font-size:.92rem;line-height:1.8;margin:1.4rem 0 2rem}
-.s-highlights{display:flex;flex-direction:column;gap:.75rem}
-.s-hi{display:flex;align-items:center;gap:.75rem;font-size:.88rem;color:var(--muted)}
-.s-hi::before{content:'→';color:#fff;font-family:var(--mono);font-size:.75rem;flex-shrink:0}
-.signup-form{display:flex;flex-direction:column;gap:1.6rem}
+.signup-form{display:flex;flex-direction:column;gap:1.3rem}
+.signup-form .fg input,.signin-form .fg input{margin-bottom:0;padding:10px 12px}
+.signup-form{gap:1rem}
+.signup-form .form-row{gap:1rem}
+.signup-form .btn-submit{margin-top:.2rem}
 .fg{position:relative}
 .fg label{display:block;font-family:var(--mono);font-size:.67rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem;transition:color .2s}
 .fg:focus-within label{color:#fff}
@@ -219,18 +200,18 @@ h1.hero-h{font-family:var(--serif);font-size:clamp(3.2rem,6.5vw,6.5rem);font-wei
 .form-legal{font-family:var(--mono);font-size:.62rem;color:#333;line-height:1.65}
 .form-legal a{color:#444;text-decoration:none;transition:color .2s}
 .form-legal a:hover{color:#fff}
-#faq{padding:8rem 5%;background:var(--bg2);border-top:1px solid var(--border)}
-.faq-list{margin-top:4rem;max-width:820px}
+#faq{padding:5rem 5%;background:var(--bg2);border-top:1px solid var(--border)}
+.faq-list{margin-top:2.5rem;max-width:820px}
 .faq-item{border-bottom:1px solid var(--border)}
-.faq-q{width:100%;background:none;border:none;padding:1.8rem 0;display:flex;align-items:center;justify-content:space-between;gap:2rem;cursor:none;text-align:left}
-.faq-qt{font-family:var(--serif);font-size:1.2rem;font-weight:600;color:#fff;transition:color .2s}
+.faq-q{width:100%;background:none;border:none;padding:1.3rem 0;display:flex;align-items:center;justify-content:space-between;gap:2rem;cursor:none;text-align:left}
+.faq-qt{font-family:var(--serif);font-size:1.05rem;font-weight:600;color:#fff;transition:color .2s}
 .faq-q:hover .faq-qt{color:rgba(255,255,255,.65)}
 .faq-ic{width:30px;height:30px;border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--muted);font-size:1.2rem;font-family:var(--mono);transition:transform .35s,background .2s,color .2s,border-color .2s}
 .faq-item.open .faq-ic{transform:rotate(45deg);background:#fff;color:#000;border-color:#fff}
 .faq-ans{max-height:0;overflow:hidden;transition:max-height .4s ease}
 .faq-item.open .faq-ans{max-height:160px}
-.faq-ans p{color:var(--muted);font-size:.9rem;line-height:1.78;padding-bottom:1.8rem}
-footer{border-top:1px solid var(--border);padding:5rem 5% 2rem}
+.faq-ans p{color:var(--muted);font-size:.85rem;line-height:1.7;padding-bottom:1.3rem}
+footer{border-top:1px solid var(--border);padding:3.5rem 5% 2rem}
 .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
 .foot-brand p{color:var(--muted);font-size:.82rem;line-height:1.7;margin:1rem 0}
 .foot-social{display:flex;gap:.6rem}
@@ -251,9 +232,23 @@ footer{border-top:1px solid var(--border);padding:5rem 5% 2rem}
 .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.85);z-index:8000;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:all .3s}
 .modal-overlay.open{opacity:1;visibility:visible}
 .modal-content{background:#0d0d0d;border:1px solid #222;padding:2.5rem;max-width:440px;width:90%;position:relative}
+.modal-wide{max-width:520px}
+#legalModal{z-index:8500}
+.modal-content.modal-legal{max-width:720px;width:92%;padding:0;display:flex;flex-direction:column;overflow:hidden;max-height:88vh;max-height:88dvh}
+.legal-head{padding:1.6rem 2rem 1.2rem;border-bottom:1px solid var(--border);flex-shrink:0}
+.legal-head .modal-title{font-size:1.5rem;padding-right:2rem}
+.legal-meta{font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;color:var(--muted);margin-top:.5rem;display:block}
+.legal-body{padding:1.2rem 2rem 2rem;overflow-y:auto;flex:1;min-height:0;-webkit-overflow-scrolling:touch}
+.legal-doc{display:none}
+.legal-doc.active{display:block}
+.legal-doc h3{font-family:var(--serif);font-size:1.05rem;font-weight:600;color:#fff;margin:1.5rem 0 .45rem}
+.legal-doc p,.legal-doc li{color:#9a9a9a;font-size:.85rem;line-height:1.7}
+.legal-doc p+p{margin-top:.6rem}
+.legal-doc ul{padding-left:1.2rem;margin-top:.5rem;display:flex;flex-direction:column;gap:.3rem}
+.legal-doc a{color:#fff}
 .modal-close{position:absolute;top:1rem;right:1rem;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer;line-height:1}
-.modal-header{margin-bottom:2rem}
-.modal-title{font-family:var(--serif);font-size:2rem;font-weight:600;color:#fff}
+.modal-header{margin-bottom:1.5rem}
+.modal-title{font-family:var(--serif);font-size:1.6rem;font-weight:600;color:#fff}
 .modal-sub{color:var(--muted);font-size:.88rem;margin-top:.4rem}
 .signin-form{display:flex;flex-direction:column;gap:1.4rem}
 .signin-options{display:flex;justify-content:space-between;align-items:center}
@@ -265,18 +260,14 @@ footer{border-top:1px solid var(--border);padding:5rem 5% 2rem}
 @media(max-width:768px){
   #hero{grid-template-columns:1fr;gap:3rem}
   .hero-right{display:none}
-  #stats{grid-template-columns:1fr 1fr}
-  .stat:nth-child(2){border-right:none}
   .feat-grid{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr}
   #about{grid-template-columns:1fr;gap:3rem}
   .about-img-wrap{display:none}
-  .testi-grid{grid-template-columns:1fr}
-  #signup{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr 1fr;gap:2rem}
   .foot-brand{grid-column:1/-1}
   .hamburger{display:flex}
-  .nav-links,.nav-cta{display:none}
+  .nav-links{display:none}
 }
 .Popularconsumption{color:var(--muted);
   font-size: 70%;width:80vw;max-width: 900px;
@@ -291,7 +282,7 @@ line-height:3vh}
 <div id="loader">
   <div class="ld-logo">CollegeTrends</div>
   <div class="ld-bar"></div>
-  <img src="Screenshot_20260408-230917_1.png" class="heroimage">
+  <img src="Screenshot_20260408-230917_1.png" class="heroimage" onerror="this.style.display='none'">
 </div>
 <style>
   .heroimage{
@@ -301,32 +292,14 @@ line-height:3vh}
    max-height: 400px;
    max-width: 400px;
   }
- .image-container {
-      position:relative;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background-color:transparent;
-      top:20vh;
-      z-index:2000;
-    }
-    .image {
-      border-radius: 12px;
-      width: auto;
-      height:auto;
-      max-width:95vw;
-      max-height:auto;
-      object-fit: cover;
-    }
-  
 </style>
 <!-- Mobile menu -->
 <div class="mob-menu" id="mobMenu">
   <a href="#features" onclick="closeMob()">Features</a>
   <a href="#how" onclick="closeMob()">How It Works</a>
   <a href="#about" onclick="closeMob()">About</a>
-  <a href="#signup" onclick="closeMob()">Get Started</a>
-  <a href="#" onclick="openSignin();closeMob()">Sign In</a>
+  <a href="#" onclick="openSignup();closeMob();return false">Sign Up</a>
+  <a href="#" onclick="openSignin();closeMob();return false">Sign In</a>
 </div>
 
 <!-- Nav -->
@@ -338,12 +311,12 @@ line-height:3vh}
     <li><a href="#about">About</a></li>
     <li><a href="#faq">FAQ</a></li>
   </ul>
-  <button class="nav-cta" onclick="openSignin()">Sign In</button>
-  <button class="hamburger" id="hamBtn" onclick="toggleMob()"><span></span><span></span><span></span></button>
-</nav>
-  <div class="image-container">
-    <img src="Screenshot_20260408-234957_1.png" alt="Your Image" class="image">
+  <div class="nav-actions">
+    <button class="nav-cta nav-cta-ghost" onclick="openSignin()">Sign In</button>
+    <button class="nav-cta" onclick="openSignup()">Sign Up</button>
+    <button class="hamburger" id="hamBtn" onclick="toggleMob()" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
+</nav>
 <!-- Hero -->
 <section id="hero">
   <div class="hero-grid-bg"></div>
@@ -354,13 +327,10 @@ line-height:3vh}
       <span class="hl"><span>Dubai meets Dublin,</span></span>
       <span class="hl"><span>and Every Student tells their Story."</span></span>
     </h1>
-    <p class="hero-sub">Connect with students across the Globe. Share resources, build 
-networks, and grow together.
-No cap. No gatekeeping. Just the whole world's student population 
-finally in one place — and yes, we know you have a deadline right now.</p>
+    <p class="hero-sub">Connect with students across the globe. Share resources, build networks, and grow together — all in one place.</p>
     <div class="hero-tw"><span id="twEl" class="tw-text"></span></div>
     <div class="hero-btns">
-      <a href="#signup" class="btn-white">Get Started →</a>
+      <a href="#" class="btn-white" onclick="openSignup();return false">Get Started →</a>
       <a href="#features" class="btn-ghost">Learn More</a>
     </div>
 
@@ -373,14 +343,8 @@ finally in one place — and yes, we know you have a deadline right now.</p>
       <img class="img-sq" src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=400&q=80" alt="">
       <img class="img-sq" src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=400&q=80" alt="">
     </div>
-    <div class="hero-chip chip-a">🎓 12K+ Students Active</div>
-    <div class="hero-chip chip-b">📚 340+ Institutions</div>
   </div>
 </section>
-  <div style="top:0vh;" class="image-container">
-    <img  src="Screenshot_20260408-232141_1.png" alt="Your Image" class="image">
-  </div>
-  <div style="color:transparent;">777i</div>
 <!-- Marquee -->
 <div class="marquee-wrap">
   <div class="marquee-inner">
@@ -390,14 +354,6 @@ finally in one place — and yes, we know you have a deadline right now.</p>
   </div>
 </div>
 
-<!-- Stats -->
-<section id="stats">
-  <div class="stat reveal"><span class="stat-n" data-count="4" data-suffix="+">0</span><span class="stat-l">Active Students</span></div>
-  <div class="stat reveal"><span class="stat-n" data-count="2" data-suffix="+">0</span><span class="stat-l">Institutions</span></div>
-  <div class="stat reveal"><span class="stat-n" data-count="2" data-suffix="+">0</span><span class="stat-l">Courses & Specialties</span></div>
-  <div class="stat reveal"><span class="stat-n" data-count="0" data-suffix="1">0</span><span class="stat-l">Countries Represented</span></div>
-</section>
-
 <!-- Features -->
 <section id="features">
   <div class="sec-head reveal">
@@ -405,62 +361,28 @@ finally in one place — and yes, we know you have a deadline right now.</p>
     <span class="sec-count">04 features</span>
   </div>
   <div class="feat-grid">
-    <div class="feat-card reveal"><span class="feat-num">01 —</span><span class="feat-ico">🎓</span><h3 class="feat-title">Courses & Specialties</h3><p class="feat-text">Discover and share knowledge across every field — engineering, medicine, arts, law, and beyond. Browse by institution, discipline, or trending topic.</p></div>
-    <div class="feat-card reveal"><span class="feat-num">02 —</span><span class="feat-ico">🌍</span><h3 class="feat-title">Academic Community</h3><p class="feat-text">Connect with peers, educators, and alumni from universities, polytechnics, and colleges across  <u><b>The World.</b></u> Real connections built on shared academic purpose.</p></div>
-    <div class="feat-card reveal"><span class="feat-num">03 —</span><span class="feat-ico">📄</span><h3 class="feat-title">Shared Resources</h3><p class="feat-text">Access study materials, guidelines, research papers, and course notes. Contribute and collaborate with your academic community in real time.</p></div>
+    <div class="feat-card reveal"><span class="feat-num">01 —</span><span class="feat-ico">🎓</span><h3 class="feat-title">Courses & Specialties</h3><p class="feat-text">Discover and share knowledge across every field, from engineering to law. Browse by institution, discipline, or trending topic.</p></div>
+    <div class="feat-card reveal"><span class="feat-num">02 —</span><span class="feat-ico">🌍</span><h3 class="feat-title">Academic Community</h3><p class="feat-text">Connect with peers, educators, and alumni from institutions <b>around the world</b>, built on shared academic purpose.</p></div>
+    <div class="feat-card reveal"><span class="feat-num">03 —</span><span class="feat-ico">📄</span><h3 class="feat-title">Shared Resources</h3><p class="feat-text">Access study materials, research papers, and course notes, and contribute to your academic community.</p></div>
     <div class="feat-card reveal">
       <span class="feat-num">04 —</span>
-    <span class="feat-ico">📡</span><h3 class="feat-title">Stay in the Trend</h3><p class="feat-text">Get platform updates, release notes, and academic announcements. Never miss what's happening across your campus or the broader academic world.</p></div>
+    <span class="feat-ico">📡</span><h3 class="feat-title">Stay in the Trend</h3><p class="feat-text">Get platform updates and academic announcements from your campus and beyond.</p></div>
   </div>
 </section>
 <!-- How it works -->
 <section id="how">
-    <div class="image-container" style="top:0vh">
-    <img src="Screenshot_20260408-233200_1.png" alt="Your Image" class="image">
-  </div><div style="color:transparent">777</div>
 
-  <div class="reveal"><span class="sec-tag">Simple Onboarding</span><h2 class="sec-title">Enjoy</h2></div>
+  <div class="reveal"><span class="sec-tag">Simple Onboarding</span><h2 class="sec-title">How It Works</h2></div>
   <div class="steps">
-    <div class="step reveal"><span class="step-n">01</span><h3 class="step-title">Create Your Profile</h3><p class="step-text">Sign up with your name, institution, and course. Your profile is your academic identity on CollegeTrends.</p></div>
-    <div class="step reveal"><span class="step-n">02</span><h3 class="step-title">Find Your Network/community</h3><p class="step-text">Connect with students and educators from your institution and accross the globe. Post organized by course, specialty, and academic interest, Uni & Popularity.</p></div>
-    <div class="step reveal"><span class="step-n">03</span><h3 class="step-title">Share & Grow</h3><p class="step-text">Post resources, ask questions, share insights, and engage with academic content that actually matters to your field and career.</p></div>
-    
-    <div class="step reveal">
-  <span class="step-n">04</span>
-  <h3 class="step-title">Stay in the Trend</h3>
-  <p class="step-text">The half-life of academic knowledge is now 18 months and shrinking. In a landscape where 2.5 million new research papers publish annually and predatory journals spam your inbox daily, staying current isn't about consuming more—it's about filtering better. CollegeTrends deploys network effects over brute force: when 264 million students and researchers curate collectively, you don't drown in information. You surface what matters before it hits mainstream citation indexes. Early signal, zero noise.</p>
-</div>
-<div class="step reveal">
-  <span class="step-n">05</span>
-  <h3 class="step-title">Demolish the Paywall</h3>
-  <p class="step-text">The academic publishing complex extracts $25 billion annually while paying authors zero. 72% of peer-reviewed research remains locked behind paywalls, forcing even MIT researchers to use Sci-Hub. This isn't a business model—it's a market failure. CollegeTrends operates on the radical premise that knowledge created with public funding should flow freely to the public. We bypass the $40-per-article tollbooth not through piracy, but through institutional network effects: when universities interconnect directly, publishers become obsolete middlemen.</p>
-</div>
-<div class="step reveal">
-  <span class="step-n">06</span>
-  <h3 class="step-title">Monetize Your Cognition</h3>
-  <p class="step-text">Higher education has bifurcated into two economies: the tenured elite with research budgets, and the 45% of full-time students working 20+ hours weekly at unrelated jobs to survive. Meanwhile, the gig economy absorbs 24% of the workforce, yet academic skills remain non-fungible. CollegeTrends bridges this arbitrage gap. Peer review, data cleaning, literature synthesis—these are high-value cognitive tasks that firms pay consultants $200/hour to perform. We cut out the consulting middle layer and route capital directly to the cognitive workers. Your expertise isn't just "experience" to list on a CV—it's liquid capital.</p>
-</div>
-<div class="step reveal">
-  <span class="step-n">07</span>
-  <h3 class="step-title">Kill Email, Start Building</h3>
-  <p class="step-text">Academic collaboration has a coordination problem. Email threads fracture. Slack channels dilute into noise. 60.9% of UK research is now internationally co-authored, yet we still coordinate across time zones using tools designed for corporate marketing teams. CollegeTrends treats messaging as infrastructure, not feature creep. End-to-end encryption for IP protection. Thread-based organization by research phase. Smart routing that connects methodology questions to methodologists, not to your entire contact list. When communication friction drops, breakthrough frequency rises.</p>
-</div>
-<div class="step reveal">
-  <span class="step-n">08</span>
-  <h3 class="step-title">Collaborate Without Friction</h3>
-  <p class="step-text">Research productivity follows a power law: 1% of institutions produce 40% of breakthroughs. This concentration isn't because other 99% lack talent—they lack access. The UK produces more internationally co-authored papers than any major nation not because British researchers are superior, but because they network better. CollegeTrends democratizes this advantage. Real-time co-authoring with version control for datasets. Shared annotation layers on live papers. Project workspaces that inherit institutional permissions automatically. We don't just "enable" collaboration—we remove the transaction costs that currently restrict high-impact work to elite clusters.</p>
-</div>
-<div class="step reveal">
-  <span class="step-n">09</span>
-  <h3 class="step-title">Access the Global Brain</h3>
-  <p class="step-text">The U.S. hosts 1.2 million international students contributing $55 billion annually, yet most return home without maintaining institutional ties. This is brain circulation failure. LinkedIn commodifies connections; Twitter randomizes them; ResearchGate gamifies them with meaningless metrics. CollegeTrends engineers serendipity through structured access. Direct mentorship booking with verified experts. Q&A protocols that respect time constraints. 200+ countries represented not as a diversity statistic, but as a distributed cognition network. When a researcher in Nairobi can seamlessly collaborate with a lab in Boston, we stop talking about "brain drain" and start operating as a global brain.</p>
-</div>
-<div class="step reveal">
-  <span class="step-n">010</span>
-  <h3 class="step-title">Intelligence Over Alerts</h3>
-  <p class="step-text">Grant deadlines kill more research than hypothesis failure. 84% of universities now prioritize international recruitment, creating a hyper-competitive funding landscape where timing equals survival. Yet current notification systems operate on blunt-force psychology: blast everything, hope something sticks. CollegeTrends employs adversarial filtering. Our notification layer learns not just what you click, but what advances your specific research trajectory. Grant alerts 90 days pre-deadline with collaborator matching. Citation alerts when competitors publish in your whitespace. Conference deadlines weighted by your submission history. We don't notify you more—we notify you better. Attention is the scarcest resource in academia; we treat it as such.</p>
-</div>
-    
+    <div class="step reveal"><span class="step-n">01</span><h3 class="step-title">Create Your Profile</h3><p class="step-text">Sign up with your name, institution, and course. Your profile is your academic identity.</p></div>
+    <div class="step reveal"><span class="step-n">02</span><h3 class="step-title">Find Your Community</h3><p class="step-text">Connect with students and educators from your institution and across the globe, organized by course, specialty, and interest.</p></div>
+    <div class="step reveal"><span class="step-n">03</span><h3 class="step-title">Share & Grow</h3><p class="step-text">Post resources, ask questions, and engage with academic content that matters to your field.</p></div>
+    <div class="step reveal"><span class="step-n">04</span><h3 class="step-title">Stay in the Trend</h3><p class="step-text">Smart filtering and relevant notifications keep you current without the noise.</p></div>
+    <div class="step reveal"><span class="step-n">05</span><h3 class="step-title">Open Access to Knowledge</h3><p class="step-text">Share and find study materials freely, without paywalls getting in the way.</p></div>
+    <div class="step reveal"><span class="step-n">06</span><h3 class="step-title">Monetize Your Skills</h3><p class="step-text">Turn academic strengths like peer review and data work into opportunities.</p></div>
+    <div class="step reveal"><span class="step-n">07</span><h3 class="step-title">Message Securely</h3><p class="step-text">Direct messaging built for academic collaboration, in one organized place.</p></div>
+    <div class="step reveal"><span class="step-n">08</span><h3 class="step-title">Collaborate Without Friction</h3><p class="step-text">Work with peers across institutions and time zones on shared projects.</p></div>
+    <div class="step reveal"><span class="step-n">09</span><h3 class="step-title">Access the Global Network</h3><p class="step-text">Reach mentors and researchers worldwide and build lasting academic ties.</p></div>
   </div>
 </section>
 
@@ -473,54 +395,9 @@ finally in one place — and yes, we know you have a deadline right now.</p>
   <div class="about-text reveal">
     <span class="sec-tag">Our Story</span>
     <h2 class="sec-title">More Than a Platform.<br><em>A Movement.</em></h2>
-    <p>CollegeTrends was built from a simple truth — <strong>students are brilliant, but disconnected.</strong> Across the World, incredible academic talent sits isolated within campus walls, with no shared space to grow together.</p>
-    <p>Whether you're a first-year student, a PhD researcher, or a lecturer building course communities — <strong>this is your space.</strong></p>
-    <p>We believe the future of education is social, shared, and borderless. <strong>CollegeTrends is where that future starts.</strong></p>
-    <a href="#signup" class="btn-white" style="margin-top:.8rem;align-self:flex-start">Join the Movement →</a>
-  </div>
-</section>
-
-<!-- Testimonials -->
-<section id="testimonials">
-  <div class="sec-head reveal">
-    <div><span class="sec-tag">Community Voices</span><h2 class="sec-title">What Students | Researchers Say.</h2></div>
-    <span class="sec-count">03 stories</span>
-  </div>
-  <div class="testi-grid">
-    <div class="testi reveal"><p class="testi-q">"Finally a platform that actually understands the Global Uni/related level academic experience. It's not just another social app — it feels genuinely built for us."</p><div class="testi-author"><img class="testi-av" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt=""><div><span class="testi-name">Robert O.</span><span class="testi-role">Computer Science · NYU</span></div></div></div>
-    <div class="testi reveal"><p class="testi-q">"I connected with students from three other universities in the same specialty as me within my first week. The academic community here is genuinely helpful."</p><div class="testi-author"><img class="testi-av" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt=""><div><span class="testi-name">Felicia K.</span><span class="testi-role">Law & Policy · UCLA</span></div></div></div>
-    <div class="testi reveal"><p class="testi-q">"As an educator, I use CollegeTrends to share resources and stay connected with my students between lectures. It's become part of how I teach."</p><div class="testi-author"><img class="testi-av" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=100&q=80" alt=""><div><span class="testi-name">Dr. James F.</span><span class="testi-role">Lecturer · Princeton</span></div></div></div>
-  </div>
-</section>
-
-<!-- Signup -->
-<section id="signup">
-  <div class="signup-left reveal">
-    <span class="sec-tag">Join CollegeTrends</span>
-    <h2 class="sec-title">Your Academic<br>Journey Starts Here</h2>
-    <p>Create your free account in under a minute. Join thousands of students and educators already building their academic communities.</p>
-    <div class="s-highlights">
-      <div class="s-hi">Free to join, always</div>
-      <div class="s-hi">Connect with your institution</div>
-      <div class="s-hi">Share and discover academic resources</div>
-      <div class="s-hi">Build your academic reputation</div>
-    </div>
-  </div>
-  <div class="reveal">
-    <form class="signup-form" onsubmit="handleSignup(event)">
-      <div class="form-row">
-        <div class="fg"><label for="f-username">Username</label><input type="text" id="f-username" placeholder="e.g. john_wick" autocomplete="off" required><span class="form-hint">Unique · no spaces</span></div>
-        <div class="fg"><label for="f-fullname">Full Name</label><input type="text" id="f-fullname" placeholder="Your real name" required></div>
-      </div>
-      <div class="fg"><label for="f-email">Email Address</label><input type="email" id="f-email" placeholder="your@email.com" required></div>
-      <div class="fg"><label for="f-password">Password</label><input type="password" id="f-password" placeholder="Min 6 characters" required></div>
-      <div class="form-row">
-        <div class="fg"><label for="f-uni">University / Institution</label><input type="text" id="f-uni" placeholder="e.g. UNILAG, LASU, OAU" required></div>
-        <div class="fg"><label for="f-course">Course / Specialty</label><input type="text" id="f-course" placeholder="e.g. Computer Science" required></div>
-      </div>
-      <button type="submit" class="btn-submit" id="submitBtn">Create My Account →</button>
-      <p class="form-legal">By creating an account you agree to our <a href="#terms">Terms of Service</a> and <a href="#privacy">Privacy Policy</a>.</p>
-    </form>
+    <p>CollegeTrends was built on a simple truth: <strong>students are brilliant, but disconnected.</strong> Great academic talent sits isolated within campus walls, with no shared space to grow together.</p>
+    <p>Whether you're a first-year student, a researcher, or a lecturer, <strong>this is your space.</strong> We believe the future of education is social, shared, and borderless.</p>
+    <a href="#" class="btn-white" style="margin-top:.8rem;align-self:flex-start" onclick="openSignup();return false">Join Now →</a>
   </div>
 </section>
 
@@ -535,8 +412,6 @@ finally in one place — and yes, we know you have a deadline right now.</p>
   </div>
 </section>
 
-<div id="terms" style="height:0"></div>
-<div id="privacy" style="height:0"></div>
 
 <!-- Footer -->
 <footer>
@@ -546,13 +421,181 @@ finally in one place — and yes, we know you have a deadline right now.</p>
       <p>The academic social network for students, educators, and institutions across The Planet.</p>
       <div class="foot-social"><a href="#" class="soc-btn">𝕏</a><a href="#" class="soc-btn">in</a><a href="#" class="soc-btn">ig</a></div>
     </div>
-    <div class="foot-col"><h4>Platform</h4><ul><li><a href="#about">About Us</a></li><li><a href="#features">Features</a></li><li><a href="#signup">Get Started</a></li></ul></div>
-    <div class="foot-col"><h4>Community</h4><ul><li><a href="#faq">Help Center</a></li><li><a href="#">Contact Support</a></li></ul></div>
-    <div class="foot-col"><h4>Legal</h4><ul><li><a href="#terms">Terms of Service</a></li><li><a href="#privacy">Privacy Policy</a></li></ul></div>
+    <div class="foot-col"><h4>Platform</h4><ul><li><a href="#about">About Us</a></li><li><a href="#features">Features</a></li><li><a href="#" onclick="openSignup();return false">Sign Up</a></li></ul></div>
+    <div class="foot-col"><h4>Community</h4><ul><li><a href="#faq">Help Center</a></li><li><a href="#" onclick="openLegal('support');return false">Contact Support</a></li></ul></div>
+    <div class="foot-col"><h4>Legal</h4><ul><li><a href="#" onclick="openLegal('terms');return false">Terms of Service</a></li><li><a href="#" onclick="openLegal('privacy');return false">Privacy Policy</a></li></ul></div>
   </div>
   <div class="foot-bottom">
     <p>© 2026 CollegeTrends. All rights reserved.</p>
-    <div class="foot-bottom-links"><a href="#terms">Terms</a><a href="#privacy">Privacy</a><a href="#faq">Help</a></div>
+    <div class="foot-bottom-links"><a href="#" onclick="openLegal('terms');return false">Terms</a><a href="#" onclick="openLegal('privacy');return false">Privacy</a><a href="#faq">Help</a></div>
+  </div>
+
+
+  <!-- Signup Modal -->
+  <div class="modal-overlay" id="signupModal" onclick="closeSignupOutside(event)">
+    <div class="modal-content modal-wide" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeSignup()" aria-label="Close">×</button>
+      <div class="modal-header">
+        <span class="sec-tag">Join CollegeTrends</span>
+        <h2 class="modal-title">Create Account</h2>
+        <p class="modal-sub">Free to join. Takes under a minute.</p>
+      </div>
+      <form class="signup-form" onsubmit="handleSignup(event)">
+        <div class="form-row">
+          <div class="fg"><label for="f-username">Username</label><input type="text" id="f-username" placeholder="e.g. john_wick" autocomplete="off" required><span class="form-hint">Unique · no spaces</span></div>
+          <div class="fg"><label for="f-fullname">Full Name</label><input type="text" id="f-fullname" placeholder="Your real name" required></div>
+        </div>
+        <div class="fg"><label for="f-email">Email Address</label><input type="email" id="f-email" placeholder="your@email.com" required></div>
+        <div class="fg"><label for="f-password">Password</label><input type="password" id="f-password" placeholder="Min 6 characters" required></div>
+        <div class="form-row">
+          <div class="fg"><label for="f-uni">University / Institution</label><input type="text" id="f-uni" placeholder="e.g. Princeton" required></div>
+          <div class="fg"><label for="f-course">Course / Specialty</label><input type="text" id="f-course" placeholder="e.g. Astrophysics" required></div>
+        </div>
+        <button type="submit" class="btn-submit" id="submitBtn">Create My Account →</button>
+        <p class="form-legal">By creating an account you agree to our <a href="#" onclick="openLegal('terms');return false">Terms of Service</a> and <a href="#" onclick="openLegal('privacy');return false">Privacy Policy</a>.</p>
+      </form>
+      <div class="modal-footer"><p>Already have an account? <a href="#" onclick="closeSignup();openSignin();return false">Sign In</a></p></div>
+    </div>
+  </div>
+
+  <!-- Legal / Info Modal -->
+  <div class="modal-overlay" id="legalModal" onclick="closeLegalOutside(event)">
+    <div class="modal-content modal-legal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeLegal()" aria-label="Close">×</button>
+      <div class="legal-head">
+        <span class="sec-tag" id="legalTag">Legal</span>
+        <h2 class="modal-title" id="legalTitle"></h2>
+        <span class="legal-meta" id="legalMeta"></span>
+      </div>
+      <div class="legal-body" id="legalBody">
+<div class="legal-doc" id="doc-terms">
+<p>Welcome to CollegeTrends. These Terms of Service ("Terms") govern your access to and use of the CollegeTrends website, applications, and related services (the "Service"). Please read them carefully.</p>
+<h3>1. Acceptance of Terms</h3>
+<p>By creating an account or using the Service, you agree to be bound by these Terms and our Privacy Policy. If you do not agree, please do not use the Service.</p>
+<h3>2. Eligibility</h3>
+<p>CollegeTrends is intended for students, educators, and researchers in higher education. You must be at least 16 years old, or the minimum age of digital consent in your country if higher, and you must be able to enter into a binding agreement.</p>
+<h3>3. Your Account</h3>
+<ul>
+<li>You must provide accurate and complete registration information and keep it up to date.</li>
+<li>You are responsible for keeping your password confidential and for all activity under your account.</li>
+<li>You must notify us promptly of any unauthorized use of your account.</li>
+<li>Each person may maintain only one account, and accounts may not be sold or transferred.</li>
+</ul>
+<h3>4. Acceptable Use</h3>
+<p>You agree not to:</p>
+<ul>
+<li>Harass, threaten, impersonate, or discriminate against any person.</li>
+<li>Post unlawful, hateful, sexually explicit, or deliberately misleading content.</li>
+<li>Upload malware or attempt to disrupt, scrape, or gain unauthorized access to the Service.</li>
+<li>Use the Service for spam, unsolicited advertising, or commercial solicitation without our permission.</li>
+<li>Share exam answers or other material in a way that facilitates academic misconduct.</li>
+</ul>
+<h3>5. Your Content</h3>
+<p>You retain ownership of the content you post, including posts, comments, messages, and shared resources ("User Content"). By posting, you grant CollegeTrends a worldwide, non-exclusive, royalty-free license to host, store, display, and distribute your User Content solely to operate, improve, and promote the Service.</p>
+<p>You are responsible for your User Content and confirm that you have the rights needed to share it.</p>
+<h3>6. Shared Resources and Copyright</h3>
+<p>Only share study materials, papers, and notes that you created or have permission to distribute. We respect intellectual property rights and may remove content, and suspend repeat infringers, when we receive a valid notice of infringement. To report content, please use the Contact Support page.</p>
+<h3>7. Our Intellectual Property</h3>
+<p>The Service, including its design, branding, text, and software, is owned by CollegeTrends and protected by applicable intellectual property laws. These Terms do not grant you any right to use our name, logo, or trademarks.</p>
+<h3>8. Suspension and Termination</h3>
+<p>We may suspend or terminate your access at any time, with or without notice, if you violate these Terms or if your use creates risk or legal exposure for us or other users. You may stop using the Service and delete your account at any time.</p>
+<h3>9. Disclaimers</h3>
+<p>The Service is provided "as is" and "as available," without warranties of any kind, express or implied. We do not guarantee that the Service will be uninterrupted or error-free, and we do not verify the accuracy of User Content. Content shared by users is not professional or academic advice.</p>
+<h3>10. Limitation of Liability</h3>
+<p>To the fullest extent permitted by law, CollegeTrends and its team will not be liable for any indirect, incidental, special, or consequential damages, or for loss of data, profits, or goodwill, arising from your use of the Service.</p>
+<h3>11. Changes to These Terms</h3>
+<p>We may update these Terms from time to time. If we make material changes, we will notify you through the Service or by email. Continued use after changes take effect means you accept the updated Terms.</p>
+<h3>12. Governing Law</h3>
+<p>These Terms are governed by the laws of the jurisdiction in which CollegeTrends operates, without regard to conflict-of-law rules. Any dispute will be resolved in the competent courts of that jurisdiction, unless mandatory consumer law in your country provides otherwise.</p>
+<h3>13. Contact</h3>
+<p>Questions about these Terms? Reach us at <a href="#" class="js-support-email"></a>.</p>
+</div>
+<div class="legal-doc" id="doc-privacy">
+<p>Your privacy matters to us. This Privacy Policy explains what information CollegeTrends collects, how we use it, and the choices you have.</p>
+<h3>1. Information We Collect</h3>
+<p><strong style="color:#fff;font-weight:600">Information you provide:</strong></p>
+<ul>
+<li>Account details: username, full name, email address, and password.</li>
+<li>Academic details: university or institution and course or specialty.</li>
+<li>Profile details such as your bio and profile photo, if you add them.</li>
+<li>Content you create: posts, comments, messages, and shared resources.</li>
+<li>Messages you send to our support team.</li>
+</ul>
+<p><strong style="color:#fff;font-weight:600">Information collected automatically:</strong></p>
+<ul>
+<li>Device and browser information, such as device type and operating system.</li>
+<li>Usage information, such as pages viewed, features used, and timestamps.</li>
+</ul>
+<h3>2. How We Use Your Information</h3>
+<ul>
+<li>To create and manage your account and provide the Service.</li>
+<li>To connect you with students and educators from your institution and field.</li>
+<li>To personalize content and send notifications you have enabled.</li>
+<li>To keep the platform safe, prevent abuse, and enforce our Terms.</li>
+<li>To maintain, analyze, and improve the Service.</li>
+<li>To comply with legal obligations.</li>
+</ul>
+<h3>3. What Others Can See</h3>
+<p>Your username, name, institution, course, bio, and posts may be visible to other users depending on your profile and content settings. Please avoid posting sensitive personal information in public areas.</p>
+<h3>4. How We Share Information</h3>
+<p>We do not sell your personal data. We share information only:</p>
+<ul>
+<li>With service providers who help us run the Service (such as hosting and email), under confidentiality obligations.</li>
+<li>When required by law, legal process, or to protect the rights and safety of users and the public.</li>
+<li>As part of a merger, acquisition, or transfer of the Service, with notice to you.</li>
+</ul>
+<h3>5. Cookies and Local Storage</h3>
+<p>We use browser local storage to keep you signed in and to remember basic preferences. You can clear this data at any time through your browser settings, though you may need to sign in again.</p>
+<h3>6. Data Retention</h3>
+<p>We keep your information for as long as your account is active or as needed to provide the Service. When you delete your account, we delete or anonymize your personal data within a reasonable period, except where we must retain it for legal or security reasons.</p>
+<h3>7. Security</h3>
+<p>We use reasonable technical and organizational measures to protect your information. However, no system is completely secure, and we cannot guarantee absolute security. Please use a strong, unique password.</p>
+<h3>8. Your Rights and Choices</h3>
+<p>Depending on where you live, you may have the right to:</p>
+<ul>
+<li>Access and receive a copy of your personal data.</li>
+<li>Correct inaccurate information, which you can do in your profile settings.</li>
+<li>Delete your account and personal data.</li>
+<li>Object to or restrict certain processing.</li>
+</ul>
+<p>To exercise these rights, contact us using the details below.</p>
+<h3>9. Children</h3>
+<p>The Service is not directed to children under 16, and we do not knowingly collect their personal data. If you believe a child has provided us information, please contact us so we can remove it.</p>
+<h3>10. International Users</h3>
+<p>CollegeTrends serves users worldwide. Your information may be processed in countries other than your own, and we take steps to protect it wherever it is handled.</p>
+<h3>11. Changes to This Policy</h3>
+<p>We may update this policy from time to time. We will post the updated version here with a new "Last updated" date and notify you of material changes.</p>
+<h3>12. Contact Us</h3>
+<p>For privacy questions or requests, email <a href="#" class="js-support-email"></a>.</p>
+</div>
+<div class="legal-doc" id="doc-support">
+<p>We are here to help. Whether you are stuck signing in or want to report a problem, this page explains how to reach us and how to get the fastest response.</p>
+<h3>1. Before You Contact Us</h3>
+<p>Many common questions, including cost, who can join, and privacy, are answered in our <a href="#faq" onclick="closeLegal()">Help Center</a>.</p>
+<h3>2. How We Can Help</h3>
+<ul>
+<li>Account access, such as sign-in problems or password resets.</li>
+<li>Bug reports and technical issues.</li>
+<li>Reporting abusive, harmful, or inappropriate content or users.</li>
+<li>Copyright and intellectual property concerns.</li>
+<li>Privacy requests, such as access, correction, or deletion of your data.</li>
+<li>Feedback and feature suggestions.</li>
+</ul>
+<h3>3. Email Support</h3>
+<p>Send your message to <a href="#" class="js-support-email"></a>. To help us resolve your request quickly, please include:</p>
+<ul>
+<li>Your username and the email address on your account.</li>
+<li>A clear description of the issue and the steps that led to it.</li>
+<li>Your device, browser, and any screenshots or error messages.</li>
+</ul>
+<p>Please do not send your password in any message. We will never ask for it.</p>
+<h3>4. Reporting Content or Abuse</h3>
+<p>Include a link to the post, comment, or profile, and explain why you believe it violates our Terms of Service. Reports are reviewed confidentially, and we will take appropriate action.</p>
+<h3>5. Response Times</h3>
+<p>We aim to respond to all requests as quickly as we can. Urgent safety concerns are prioritized. If you are in immediate danger, please contact your local emergency services first.</p>
+</div>
+      </div>
+    </div>
   </div>
 
   <!-- Signin Modal -->
@@ -572,7 +615,7 @@ finally in one place — and yes, we know you have a deadline right now.</p>
         </div>
         <button type="submit" class="btn-submit" id="signinBtn">Sign In →</button>
       </form>
-      <div class="modal-footer"><p>Don't have an account? <a href="#signup" onclick="closeSignin();document.getElementById('signup').scrollIntoView({behavior:'smooth'})">Get Started</a></p></div>
+      <div class="modal-footer"><p>Don't have an account? <a href="#" onclick="closeSignin();openSignup();return false">Sign Up</a></p></div>
     </div>
   </div>
 </footer>
@@ -584,7 +627,8 @@ finally in one place — and yes, we know you have a deadline right now.</p>
 <style>
 :root{--bg:#000;--surface:#0a0a0a;--elevated:#121212;--border:#262626;--text:#fff;--text-secondary:#a8a8a8;--accent:#fff;--error:#ff3040;--success:#00d084;--font-main:'Inter',sans-serif;--font-display:'Syne',sans-serif}
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{height:100%;background:var(--bg);color:var(--text);font-family:var(--font-main);overflow:hidden}
+html,body{min-height:100%;background:var(--bg);color:var(--text);font-family:var(--font-main)}
+html.in-app,body.in-app{height:100%;overflow:hidden}
 #app{max-width:480px;height:100vh;margin:0 auto;background:var(--bg);position:relative;border-left:none;border-right:none;overflow:hidden}
 .scroll-container{height:calc(100vh - 60px);overflow-y:auto;overflow-x:hidden;scrollbar-width:none;-ms-overflow-style:none;padding-bottom:80px}
 .scroll-container::-webkit-scrollbar{display:none}
@@ -594,10 +638,11 @@ html,body{height:100%;background:var(--bg);color:var(--text);font-family:var(--f
 .nav-item.active svg{stroke:var(--text);fill:var(--text)}
 .nav-item.create svg{stroke:var(--text);fill:none;transform:scale(1.2)}
 .nav-badge{position:absolute;top:12px;right:calc(50% - 12px);width:8px;height:8px;background:var(--error);border-radius:50%;border:2px solid var(--bg)}
-.top-header{position:sticky;top:0;backdrop-filter:blur(20px);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;z-index:100;}
+.top-header{position:absolute;top:10px;left:10px;z-index:100;display:flex;pointer-events:none}
+.top-header .menu-btn{pointer-events:auto}
 .logo-text{font-family:cursive;font-weight:800;font-size:20px;letter-spacing:-.5px}
-.menu-btn{width:32px;height:32px;display:flex;flex-direction:column;justify-content:center;gap:5px;cursor:pointer}
-.menu-btn span{display:block;width:20px;height:2px;background:var(--text);border-radius:1px}
+.menu-btn{width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.45);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer}
+.menu-btn span{display:block;width:16px;height:1.5px;background:var(--text);border-radius:1px}
 .drawer{position:fixed;top:0;left:0;width:280px;height:100%;background:var(--surface);border-right:1px solid var(--border);z-index:2000;transform:translateX(-100%);transition:transform .3s ease;overflow-y:auto}
 .drawer.open{transform:translateX(0)}
 .drawer-overlay{position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:1999;opacity:0;visibility:hidden;transition:all .3s}
@@ -627,8 +672,8 @@ html,body{height:100%;background:var(--bg);color:var(--text);font-family:var(--f
 .tag:hover{background:rgba(0,149,246,0.2)}
 .tag::before{content:'#';margin-right:2px;opacity:0.8}
 
-.post-media{width:100%;aspect-ratio:1;background:var(--elevated);object-fit:cover;display:block;cursor:pointer;border-radius:7px}
-video.post-media{aspect-ratio:auto;border-radius:7px}
+.post-media{width:100%;aspect-ratio:1;background:var(--elevated);object-fit:cover;display:block;cursor:pointer;border-radius:0}
+video.post-media{aspect-ratio:auto;border-radius:0}
 .post-actions{padding:10px 16px;display:flex;align-items:center;justify-content:space-between;}
 .action-group{display:flex;gap:14px}
 .action-btn{background:none;border:none;cursor:pointer;padding:4px;display:flex;align-items:center;gap:5px;color:var(--text-secondary);font-size:13px;font-weight:500}
@@ -644,12 +689,6 @@ video.post-media{aspect-ratio:auto;border-radius:7px}
 .post-stats{padding:0 16px 4px;font-size:13px;color:var(--text-secondary)}
 .post-comments-preview{padding:0 16px 10px;font-size:13px;color:var(--text-secondary);cursor:pointer}
 .post-comments-preview:hover{color:var(--text)}
-.skeleton{background:linear-gradient(90deg,var(--elevated) 25%,#1a1a1a 50%,var(--elevated) 75%);background-size:200% 100%;animation:shimmer 1.5s infinite;border-radius:4px}
-@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
-.skeleton-post{padding:16px}
-.skeleton-avatar{width:32px;height:32px;border-radius:50%;background:var(--elevated)}
-.skeleton-text{height:12px;background:var(--elevated);border-radius:4px;margin-bottom:8px}
-.skeleton-media{width:100%;aspect-ratio:1;background:var(--elevated)}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.98);z-index:3000;display:none;flex-direction:column}
 .modal.active{display:flex}
 .modal-hdr{padding:14px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
@@ -671,15 +710,8 @@ textarea{resize:vertical;min-height:100px}
 .comment-time{font-size:11px;color:var(--text-secondary)}
 .comment-input-bar{position:sticky;bottom:0;background:var(--surface);border-top:1px solid var(--border);padding:10px 16px;display:flex;gap:10px;align-items:center}
 .comment-input-bar input{flex:1;margin:0;border-radius:20px;padding:8px 14px}
-.search-bar{padding:12px 16px;border-bottom:1px solid var(--border)}
-.search-bar input{margin:0;border-radius:20px}
-.search-tabs{display:flex;border-bottom:1px solid var(--border)}
-.search-tab{flex:1;padding:14px;text-align:center;font-size:14px;font-weight:500;color:var(--text-secondary);cursor:pointer;border-bottom:2px solid transparent;transition:all .2s}
-.search-tab.active{color:var(--text);border-bottom-color:var(--text)}
-.people-card{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--border);cursor:pointer}
-.people-card:active{background:var(--elevated)}
 .notif-item{padding:14px 16px;border-bottom:1px solid var(--border);display:flex;gap:12px;align-items:flex-start;cursor:pointer}
-.notif-item.unread{background:rgba(255,255,255,.03)}
+.nt.unread{background:rgba(255,255,255,.03)}
 .notif-icon{width:38px;height:38px;border-radius:50%;background:var(--elevated);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:16px}
 .notif-content{flex:1}
 .notif-text{font-size:13px;line-height:1.4;margin-bottom:3px}
@@ -726,21 +758,19 @@ textarea{resize:vertical;min-height:100px}
 .play-btn::after{content:'';width:0;height:0;border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:4px}
 .video-container.paused .play-btn::after{content:'';border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent}
 /* Bottom timeline only */
-.video-controls{position:absolute;bottom:0;left:0;right:0;height:3px;background:rgba(255,255,255,0.2);cursor:pointer;opacity:0;transition:opacity 0.3s}
+.video-controls{position:absolute;bottom:0;left:0;right:0;height:1.5px;background:rgba(255,255,255,0.2);cursor:pointer;opacity:0;transition:opacity 0.3s}
 .video-container:hover .video-controls{opacity:1}
 .video-progress{height:100%;background:#fff;width:0%;position:relative}
-.video-progress::after{content:'';position:absolute;right:-6px;top:50%;transform:translateY(-50%);width:12px;height:12px;background:#fff;border-radius:50%;opacity:0;transition:opacity 0.2s;}
-.mute-btn{position:absolute;top:8px;right:8px;background:rgba(0,0,0,0.55);border:none;color:#fff;font-size:14px;width:30px;height:30px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity 0.3s;z-index:10;padding:0}
+.mute-btn{position:absolute;top:8px;right:8px;background:rgba(0,0,0,0.55);border:none;color:#fff;width:28px;height:28px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity 0.3s;z-index:10;padding:0}
 @media (max-width: 768px) { .mute-btn { opacity: 1; } }
 .video-container:hover .mute-btn{opacity:1}
-.video-container:hover .video-progress::after{opacity:1}
 /* Hide default controls */
 video::-webkit-media-controls{display:none !important}
 video::-webkit-media-controls-enclosure{display:none !important}
 video::-webkit-media-controls-panel{display:none !important}
 
-#chatPanel{position:fixed;top:0;left:50%;transform:translateX(-50%) translateX(100%);width:100%;max-width:480px;height:100vh;background:var(--bg);z-index:3500;display:flex;flex-direction:column;border-left:1px solid var(--border);border-right:1px solid var(--border);transition:transform .3s ease}
-#chatPanel.open{transform:translateX(-50%)}
+#chatPanel{position:fixed;top:0;left:50%;transform:translateX(-50%) translateX(100vw);width:100%;max-width:480px;height:100vh;background:var(--bg);z-index:3500;display:flex;flex-direction:column;border-left:1px solid var(--border);border-right:1px solid var(--border);transition:transform .3s ease,visibility 0s linear .3s;visibility:hidden}
+#chatPanel.open{transform:translateX(-50%);visibility:visible;transition:transform .3s ease,visibility 0s}
 .chat-messages-area{flex:1;overflow-y:auto;padding:12px 16px;display:flex;flex-direction:column;gap:10px}
 .msg-bubble{max-width:75%;padding:10px 14px;border-radius:18px;font-size:14px;line-height:1.4}
 .msg-incoming{background:var(--elevated);border:1px solid var(--border);align-self:flex-start;border-bottom-left-radius:4px}
@@ -751,8 +781,8 @@ video::-webkit-media-controls-panel{display:none !important}
 .chat-input-row input{flex:1;margin:0;border-radius:20px;padding:9px 14px}
 .send-btn{background:var(--text);color:var(--bg);border:none;width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 /* User profile panel */
-#userPanel{position:fixed;top:0;left:50%;transform:translateX(-50%) translateY(100%);width:100%;max-width:480px;height:100vh;background:var(--bg);z-index:3500;display:flex;flex-direction:column;border-left:1px solid var(--border);border-right:1px solid var(--border);transition:transform .3s ease;overflow:hidden}
-#userPanel.open{transform:translateX(-50%) translateY(0)}
+#userPanel{position:fixed;top:0;left:50%;transform:translateX(-50%) translateY(100%);width:100%;max-width:480px;height:100vh;background:var(--bg);z-index:3500;display:flex;flex-direction:column;border-left:1px solid var(--border);border-right:1px solid var(--border);transition:transform .3s ease,visibility 0s linear .3s;overflow:hidden;visibility:hidden}
+#userPanel.open{transform:translateX(-50%) translateY(0);visibility:visible;transition:transform .3s ease,visibility 0s}
 .panel-scroll{flex:1;overflow-y:auto}
 /* Toast */
 .toast{position:fixed;bottom:76px;left:50%;transform:translateX(-50%);background:#1a1a1a;color:#fff;padding:10px 20px;border-radius:20px;font-size:13px;z-index:9999;white-space:nowrap;border:1px solid var(--border);animation:toastIn .2s ease}
@@ -842,11 +872,9 @@ video::-webkit-media-controls-panel{display:none !important}
     </div>
   </div>
 
-  <!-- Top Header -->
+  <!-- Top Header (floating, reserves no layout space) -->
   <div id="topHeader" class="top-header">
     <div class="menu-btn" onclick="toggleDrawer()"><span></span><span></span></div>
-    <div class="logo-text">CollegeTrends</div>
-    <div style="width:32px;"></div>
   </div>
 
   <!-- Pages -->
@@ -859,93 +887,120 @@ video::-webkit-media-controls-panel{display:none !important}
         <div id="suggestedList" style="display:flex;gap:12px;overflow-x:auto;padding-bottom:4px;"></div>
       </div>
       <div id="feedContainer">
-        <div class="skeleton-post">
-          <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;"><div class="skeleton skeleton-avatar"></div><div style="flex:1;"><div class="skeleton skeleton-text" style="width:100px;"></div><div class="skeleton skeleton-text" style="width:70px;height:10px;"></div></div></div>
-          <div class="skeleton skeleton-media"></div>
-          <div style="margin-top:12px;"><div class="skeleton skeleton-text" style="width:160px;"></div></div>
+        <div class="sk-post">
+          <div class="sk-head"><div class="sk sk-avatar"></div><div class="sk-lines"><div class="sk sk-line" style="width:110px"></div><div class="sk sk-line sm" style="width:72px"></div></div></div>
+          <div class="sk sk-media"></div>
+          <div class="sk-actions"><div class="sk sk-circle"></div><div class="sk sk-circle"></div><div class="sk sk-circle"></div><div class="sk sk-circle sk-right"></div></div>
+          <div class="sk-body"><div class="sk sk-line" style="width:34%"></div><div class="sk sk-line" style="width:92%"></div><div class="sk sk-line" style="width:60%"></div></div>
         </div>
-                <div class="skeleton-post">
-          <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;"><div class="skeleton skeleton-avatar"></div><div style="flex:1;"><div class="skeleton skeleton-text" style="width:100px;"></div><div class="skeleton skeleton-text" style="width:70px;height:10px;"></div></div></div>
-          <div class="skeleton skeleton-media"></div>
-          <div style="margin-top:12px;"><div class="skeleton skeleton-text" style="width:160px;"></div></div>
+        <div class="sk-post">
+          <div class="sk-head"><div class="sk sk-avatar"></div><div class="sk-lines"><div class="sk sk-line" style="width:110px"></div><div class="sk sk-line sm" style="width:72px"></div></div></div>
+          <div class="sk sk-media"></div>
+          <div class="sk-actions"><div class="sk sk-circle"></div><div class="sk sk-circle"></div><div class="sk sk-circle"></div><div class="sk sk-circle sk-right"></div></div>
+          <div class="sk-body"><div class="sk sk-line" style="width:34%"></div><div class="sk sk-line" style="width:92%"></div><div class="sk sk-line" style="width:60%"></div></div>
         </div>
       </div>
     </div>
 
     <!-- SEARCH -->
     <div id="page-search" class="page">
-      <div class="search-bar">
-        <input type="text" id="searchInput" placeholder="Search posts, people, tags…" oninput="onSearchInput()" style="margin:0;">
+      <div class="ex-top">
+        <div class="ex-search">
+          <svg class="ex-ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="text" id="searchInput" placeholder="Search" oninput="onSearchInput()" autocomplete="off" autocapitalize="off" spellcheck="false">
+          <button class="ex-clear" id="exClear" onclick="clearSearch()" aria-label="Clear search"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="ex-tabs">
+          <button class="search-tab active" onclick="switchSearchTab('trending',this)" id="tab-trending">Trending</button>
+          <button class="search-tab" onclick="switchSearchTab('posts',this)" id="tab-posts">Posts</button>
+          <button class="search-tab" onclick="switchSearchTab('people',this)" id="tab-people">People</button>
+        </div>
       </div>
-      <div class="search-tabs">
-        <div class="search-tab active" onclick="switchSearchTab('trending',this)" id="tab-trending">Trending</div>
-        <div class="search-tab" onclick="switchSearchTab('posts',this)" id="tab-posts">Posts</div>
-        <div class="search-tab" onclick="switchSearchTab('people',this)" id="tab-people">People</div>
-      </div>
-      <div id="searchResults"></div>
+      <div id="searchResults" class="ex-results"></div>
     </div>
 
     <!-- CHATS -->
     <div id="page-chats" class="page">
-      <div class="page-hdr">
-        <div class="page-hdr-title">Messages</div>
+      <div class="wa-hdr">
+        <div class="wa-hdr-title">Chats</div>
+        <div class="wa-hdr-actions">
+          <button class="ibtn" aria-label="New chat" onclick="openCreateModal()">
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="msg-search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="text" id="convSearch" placeholder="Search" oninput="filterConversations(this.value)" autocomplete="off" autocapitalize="off" spellcheck="false">
       </div>
       <div id="conversationsList"></div>
     </div>
 
     <!-- NOTIFICATIONS -->
     <div id="page-notifications" class="page">
-      <div class="page-hdr">
-        <div class="page-hdr-title">Notifications</div>
-        <button onclick="markAllRead()" style="background:none;border:none;color:var(--text-secondary);font-size:12px;cursor:pointer;">Mark all read</button>
+      <div class="pg-hdr">
+        <div class="pg-title">Notifications</div>
+        <button class="pg-link" onclick="markAllRead()">Mark all read</button>
       </div>
       <div id="notificationsList"></div>
     </div>
 
     <!-- PROFILE -->
     <div id="page-profile" class="page">
-      <div class="profile-header-inner">
-        <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
-          <img id="profileAvatar" src="https://i.pravatar.cc/150" class="avatar" style="width:72px;height:72px;">
-          <div style="flex:1;">
-            <div id="profileUsername" style="font-weight:700;font-size:16px;"></div>
-            <div id="profileUniversity" style="font-size:13px;color:var(--text-secondary);"></div>
-            <div id="profileCourse" style="font-size:12px;color:var(--text-secondary);"></div>
+      <div class="pf">
+        <div class="pf-top">
+          <img id="profileAvatar" class="pf-av" src="https://i.pravatar.cc/150" alt="">
+          <div class="pf-stats">
+            <div class="pf-stat"><b id="statPosts">0</b><span>Posts</span></div>
+            <div class="pf-stat"><b id="statFollowers">0</b><span>Followers</span></div>
+            <div class="pf-stat"><b id="statFollowing">0</b><span>Following</span></div>
           </div>
         </div>
-        <div id="profileBio" style="font-size:14px;color:var(--text-secondary);margin-bottom:14px;"></div>
-        <div class="profile-stats-row">
-          <div class="stat-item"><span id="statPosts" class="stat-value">0</span><span class="stat-label">posts</span></div>
-          <div class="stat-item"><span id="statFollowers" class="stat-value">0</span><span class="stat-label">followers</span></div>
-          <div class="stat-item"><span id="statFollowing" class="stat-value">0</span><span class="stat-label">following</span></div>
+        <div class="pf-name" id="profileFullName"></div>
+        <div class="pf-handle" id="profileUsername"></div>
+        <div class="pf-meta" id="profileMeta"></div>
+        <div class="pf-bio" id="profileBio"></div>
+        <div class="pf-actions">
+          <button class="btn-w" onclick="openEditProfile()">Edit profile</button>
+          <button class="btn-w btn-o" onclick="navigateTo('settings')">Settings</button>
         </div>
-        <button class="btn-secondary" onclick="openEditProfile()" style="margin-top:0;">Edit Profile</button>
       </div>
-      <div class="profile-grid" id="profileGrid"></div>
+      <div class="pf-tabs"><div class="pf-tab" aria-label="Posts"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></svg></div></div>
+      <div class="pf-grid" id="profileGrid"></div>
     </div>
 
     <!-- SAVED -->
     <div id="page-saved" class="page">
-      <div class="page-hdr"><div class="page-hdr-title">Saved Posts</div></div>
+      <div class="pg-hdr"><div><div class="pg-title">Saved</div><div class="pg-sub" id="savedCount"></div></div></div>
       <div id="savedContainer"></div>
     </div>
 
     <!-- SETTINGS -->
     <div id="page-settings" class="page">
-      <div class="page-hdr"><div class="page-hdr-title">Settings</div></div>
-      <div class="settings-row" onclick="togglePrivacy()">
-        <span class="settings-label">Private Profile</span>
-        <div class="toggle-sw" id="privacyToggle"></div>
+      <div class="pg-hdr"><div class="pg-title">Settings</div></div>
+      <div class="st-card" onclick="navigateTo('profile')">
+        <img id="stAvatar" class="avatar" src="https://i.pravatar.cc/96" alt="">
+        <div class="st-row-main"><div class="st-row-t" id="stName"></div><div class="st-row-s" id="stHandle"></div></div>
+        <svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
       </div>
-      <div class="settings-row" onclick="openChangePassword()">
-        <span class="settings-label">Change Password</span>
-        <span class="settings-value">›</span>
+      <div class="st-sec">Privacy</div>
+      <div class="st-list">
+        <div class="st-row" onclick="togglePrivacy()">
+          <div class="st-row-main"><div class="st-row-t">Private profile</div><div class="st-row-s">Limit who can see your profile</div></div>
+          <div class="tg" id="privacyToggle"></div>
+        </div>
       </div>
-      <div class="settings-row" onclick="logout()" style="margin-top:20px;">
-        <span class="settings-label" style="color:var(--error);">Log Out</span>
-        <span class="settings-value" style="color:var(--error);">›</span>
+      <div class="st-sec">Account</div>
+      <div class="st-list">
+        <div class="st-row" onclick="openEditProfile()"><div class="st-row-main"><div class="st-row-t">Edit profile</div></div><svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></div>
+        <div class="st-row" onclick="navigateTo('saved')"><div class="st-row-main"><div class="st-row-t">Saved posts</div></div><svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></div>
+        <div class="st-row" onclick="navigateTo('notifications')"><div class="st-row-main"><div class="st-row-t">Notifications</div></div><svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></div>
+        <div class="st-row" onclick="openChangePassword()"><div class="st-row-main"><div class="st-row-t">Change password</div></div><svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></div>
       </div>
-      <div style="padding:20px 16px;text-align:center;color:var(--text-secondary);font-size:12px;">CollegeTrends v2.0.0</div>
+      <div class="st-list" style="margin-top:24px;">
+        <div class="st-row" onclick="logout()"><div class="st-row-main"><div class="st-row-t">Log out</div></div></div>
+      </div>
+      <div class="st-foot">CollegeTrends v2.0.0</div>
     </div>
 
   </div><!-- /mainContainer -->
@@ -973,22 +1028,25 @@ video::-webkit-media-controls-panel{display:none !important}
   <!-- Create Post Modal -->
   <div id="createModal" class="modal">
     <div class="modal-hdr">
-      <button onclick="closeCreateModal()" style="background:none;border:none;color:var(--text-secondary);font-size:14px;cursor:pointer;">Cancel</button>
-      <div class="modal-hdr-title">New Post</div>
-      <button onclick="submitPost()" id="shareBtn" style="background:none;border:none;color:var(--accent);font-weight:600;cursor:pointer;opacity:.4;" disabled>Share</button>
+      <button class="ibtn" onclick="closeCreateModal()" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="modal-hdr-title">New post</div>
+      <button class="sheet-act" onclick="submitPost()" id="shareBtn" disabled>Share</button>
     </div>
-    <div class="modal-body">
-      <div class="file-drop" onclick="document.getElementById('fileInput').click()">
-        <input type="file" id="fileInput" accept="image/*,video/*" style="display:none;" onchange="handleFileSelect(event)">
-        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" style="margin:0 auto 10px;display:block;"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-        <div style="color:var(--text-secondary);font-size:13px;">Tap to upload photo or video</div>
-<div id="filePreview" style="margin-top:10px;display:none;"></div>      </div>
-      <textarea id="postCaption" placeholder="Write a caption…" oninput="validatePost()"></textarea>
-      <div style="display:flex;gap:8px;margin-bottom:8px;">
-        <input type="text" id="tagInput" placeholder="Add tag (max 5)" style="flex:1;margin:0;" maxlength="25" onkeydown="if(event.key==='Enter'){event.preventDefault();addTag()}">
-        <button onclick="addTag()" style="background:var(--elevated);border:1px solid var(--border);color:var(--text);padding:0 14px;border-radius:8px;cursor:pointer;font-size:13px;">Add</button>
+    <div class="modal-body sheet-body">
+      <input type="file" id="fileInput" accept="image/*,video/*" style="display:none;" onchange="handleFileSelect(event)">
+      <div class="cr-drop" id="crDrop" onclick="document.getElementById('fileInput').click()">
+        <div class="cr-drop-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+        <b>Add a photo or video</b>
+        <span>Optional. Text-only posts are fine.</span>
       </div>
-      <div id="tagList" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;min-height:24px;"></div>
+      <div id="filePreview" class="cr-prev" style="display:none;"></div>
+      <textarea id="postCaption" placeholder="Write a caption…" oninput="validatePost()"></textarea>
+      <div class="cr-label">Tags</div>
+      <div class="cr-tagrow">
+        <input type="text" id="tagInput" placeholder="Add a tag (max 5)" maxlength="25" autocomplete="off" autocapitalize="off" onkeydown="if(event.key==='Enter'){event.preventDefault();addTag()}">
+        <button type="button" class="btn-w btn-o" onclick="addTag()">Add</button>
+      </div>
+      <div id="tagList" class="cr-taglist"></div>
     </div>
   </div>
 
@@ -1012,36 +1070,36 @@ video::-webkit-media-controls-panel{display:none !important}
   <!-- Edit Profile Modal -->
   <div id="editProfileModal" class="modal">
     <div class="modal-hdr">
-      <button onclick="closeEditProfile()" style="background:none;border:none;color:var(--text-secondary);font-size:14px;cursor:pointer;">Cancel</button>
-      <div class="modal-hdr-title">Edit Profile</div>
-      <button onclick="saveProfile()" style="background:none;border:none;color:var(--accent);font-weight:600;cursor:pointer;" id="saveProfileBtn">Save</button>
+      <button class="ibtn" onclick="closeEditProfile()" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="modal-hdr-title">Edit profile</div>
+      <button class="sheet-act" onclick="saveProfile()" id="saveProfileBtn">Save</button>
     </div>
-    <div class="modal-body">
-      <div style="text-align:center;margin-bottom:20px;">
-        <img id="editAvatar" src="" style="width:90px;height:90px;border-radius:50%;object-fit:cover;border:2px solid var(--border);margin-bottom:10px;display:block;margin-left:auto;margin-right:auto;">
-        <div style="color:var(--accent);font-size:13px;cursor:pointer;" onclick="document.getElementById('avatarInput').click()">Change Photo</div>
+    <div class="modal-body sheet-body">
+      <div class="ep-photo">
+        <img id="editAvatar" src="" alt="">
+        <button type="button" class="pg-link" onclick="document.getElementById('avatarInput').click()">Change photo</button>
         <input type="file" id="avatarInput" accept="image/*" style="display:none;" onchange="handleAvatarChange(event)">
       </div>
-      <input type="text" id="editName" placeholder="Full Name">
-      <input type="text" id="editUsername" placeholder="Username">
-      <input type="text" id="editUniversity" placeholder="University / Institution">
-      <input type="text" id="editCourse" placeholder="Course / Specialty">
-      <textarea id="editBio" placeholder="Bio" style="min-height:80px;"></textarea>
+      <div class="fld"><label for="editName">Name</label><input type="text" id="editName" placeholder="Full name"></div>
+      <div class="fld"><label for="editUsername">Username</label><input type="text" id="editUsername" placeholder="Username" autocapitalize="off"></div>
+      <div class="fld"><label for="editUniversity">University</label><input type="text" id="editUniversity" placeholder="University or institution"></div>
+      <div class="fld"><label for="editCourse">Course</label><input type="text" id="editCourse" placeholder="Course or specialty"></div>
+      <div class="fld"><label for="editBio">Bio</label><textarea id="editBio" placeholder="Tell people about yourself"></textarea></div>
     </div>
   </div>
 
   <!-- Change Password Modal -->
   <div id="changePasswordModal" class="modal">
     <div class="modal-hdr">
-      <button onclick="closeChangePassword()" style="background:none;border:none;color:var(--text-secondary);font-size:14px;cursor:pointer;">Cancel</button>
-      <div class="modal-hdr-title">Change Password</div>
-      <div style="width:50px;"></div>
+      <button class="ibtn" onclick="closeChangePassword()" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="modal-hdr-title">Change password</div>
+      <div style="width:40px;"></div>
     </div>
-    <div class="modal-body">
-      <input type="password" id="oldPassword" placeholder="Current Password">
-      <input type="password" id="newPassword" placeholder="New Password (min 6)">
-      <input type="password" id="confirmPassword" placeholder="Confirm New Password">
-      <button class="btn-primary" onclick="submitChangePassword()">Update Password</button>
+    <div class="modal-body sheet-body">
+      <div class="fld"><label for="oldPassword">Current password</label><input type="password" id="oldPassword" autocomplete="current-password"></div>
+      <div class="fld"><label for="newPassword">New password</label><input type="password" id="newPassword" placeholder="At least 6 characters" autocomplete="new-password"></div>
+      <div class="fld"><label for="confirmPassword">Confirm new password</label><input type="password" id="confirmPassword" autocomplete="new-password"></div>
+      <button class="btn-w" style="width:100%;margin-top:6px;" onclick="submitChangePassword()">Update password</button>
     </div>
   </div>
 
@@ -1050,53 +1108,47 @@ video::-webkit-media-controls-panel{display:none !important}
 <!-- Chat Panel (outside app for z-index) -->
 <div id="chatPanel">
   <div class="modal-hdr">
-    <button onclick="closeChatPanel()" style="background:none;border:none;color:var(--text);cursor:pointer;">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
-    </button>
-    <div style="display:flex;align-items:center;gap:8px;flex:1;justify-content:center;">
-      <img id="chatPartnerAvatar" src="" class="avatar" style="width:28px;height:28px;">
-      <div id="chatPartnerName" style="font-weight:600;font-size:15px;"></div>
+    <button class="ibtn" onclick="closeChatPanel()" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="cp-id">
+      <img id="chatPartnerAvatar" src="" class="avatar" alt="">
+      <div id="chatPartnerName" class="cp-name"></div>
     </div>
-    <div style="width:24px;"></div>
+    <div style="width:40px;"></div>
   </div>
   <div class="chat-messages-area" id="chatMessagesArea"></div>
   <div class="chat-input-row">
-    <input type="text" id="msgInput" placeholder="Message…" onkeydown="if(event.key==='Enter')sendMessage()">
-    <button class="send-btn" onclick="sendMessage()">↑</button>
+    <input type="text" id="msgInput" placeholder="Message…" autocomplete="off" onkeydown="if(event.key==='Enter')sendMessage()">
+    <button class="send-btn" onclick="sendMessage()" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
   </div>
 </div>
 
 <!-- User Profile Panel -->
 <div id="userPanel">
   <div class="modal-hdr">
-    <button onclick="closeUserPanel()" style="background:none;border:none;color:var(--text);cursor:pointer;">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
-    </button>
-    <div id="userPanelUsername" style="font-weight:600;font-size:15px;"></div>
-    <div style="width:24px;"></div>
+    <button class="ibtn" onclick="closeUserPanel()" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div id="userPanelUsername" class="modal-hdr-title"></div>
+    <div style="width:40px;"></div>
   </div>
   <div class="panel-scroll">
-    <div style="padding:20px 16px;border-bottom:1px solid var(--border);">
-      <div style="display:flex;align-items:center;gap:14px;margin-bottom:14px;">
-        <img id="userPanelAvatar" src="" class="avatar" style="width:68px;height:68px;">
-        <div>
-          <div id="userPanelFullName" style="font-weight:700;font-size:15px;margin-bottom:3px;"></div>
-          <div id="userPanelUni" style="font-size:12px;color:var(--text-secondary);"></div>
-          <div id="userPanelCourse" style="font-size:12px;color:var(--text-secondary);"></div>
+    <div class="pf">
+      <div class="pf-top">
+        <img id="userPanelAvatar" class="pf-av" src="" alt="">
+        <div class="pf-stats">
+          <div class="pf-stat"><b id="userPanelPosts">0</b><span>Posts</span></div>
+          <div class="pf-stat"><b id="userPanelFollowers">0</b><span>Followers</span></div>
+          <div class="pf-stat"><b id="userPanelFollowing">0</b><span>Following</span></div>
         </div>
       </div>
-      <div id="userPanelBio" style="font-size:13px;color:var(--text-secondary);margin-bottom:14px;"></div>
-      <div style="display:flex;justify-content:space-around;margin-bottom:14px;">
-        <div class="stat-item"><span id="userPanelPosts" class="stat-value">0</span><span class="stat-label">posts</span></div>
-        <div class="stat-item"><span id="userPanelFollowers" class="stat-value">0</span><span class="stat-label">followers</span></div>
-        <div class="stat-item"><span id="userPanelFollowing" class="stat-value">0</span><span class="stat-label">following</span></div>
-      </div>
-      <div style="display:flex;gap:8px;">
-        <button id="userPanelFollowBtn" onclick="toggleFollowUser()" class="btn-primary" style="flex:1;padding:10px;">Follow</button>
-        <button onclick="startMessageUser()" class="btn-secondary" style="flex:1;padding:10px;margin:0;">Message</button>
+      <div class="pf-name" id="userPanelFullName"></div>
+      <div class="pf-meta" id="userPanelUni"></div>
+      <div class="pf-bio" id="userPanelBio"></div>
+      <div class="pf-actions">
+        <button id="userPanelFollowBtn" class="btn-w" onclick="toggleFollowUser()">Follow</button>
+        <button class="btn-w btn-o" onclick="startMessageUser()">Message</button>
       </div>
     </div>
-    <div id="userPanelGrid" class="profile-grid"></div>
+    <div class="pf-tabs"><div class="pf-tab" aria-label="Posts"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></svg></div></div>
+    <div id="userPanelGrid" class="pf-grid"></div>
   </div>
 </div>
 
@@ -1105,6 +1157,8 @@ video::-webkit-media-controls-panel{display:none !important}
 // CONFIG & STATE
 // ─────────────────────────────────────────────────────────────────
 const API_BASE = 'https://collegetrends-server.onrender.com';
+const ICON_MUTE   = '<svg viewBox="0 0 24 24" width="15" height="15"><path d="M11 5 6 9H2v6h4l5 4V5z" fill="currentColor" stroke="none"/><line x1="23" y1="9" x2="17" y2="15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="17" y1="9" x2="23" y2="15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+const ICON_UNMUTE = '<svg viewBox="0 0 24 24" width="15" height="15"><path d="M11 5 6 9H2v6h4l5 4V5z" fill="currentColor" stroke="none"/><path d="M15.3 8.7a5 5 0 0 1 0 6.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M18.3 5.7a9.3 9.3 0 0 1 0 12.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
 
 let currentUser   = null;
 let currentConvId = null;
@@ -1249,15 +1303,27 @@ function esc(str) {
 function showApp() {
     document.getElementById('landing-section').style.display = 'none';
     document.getElementById('app').style.display = 'block';
-    document.body.style.overflow = 'hidden';
+    document.documentElement.classList.add('in-app');document.body.classList.add('in-app');
     document.getElementById('loadingScreen').classList.remove('hidden');
     loadAppData();
+}
+
+// PREVIEW MODE: true = skip the landing page and open the internal app directly (no login needed).
+// Set to false to restore the normal landing page / login flow.
+const PREVIEW_INTERNAL = false;
+
+function showAppPreview() {
+    document.getElementById('landing-section').style.display = 'none';
+    document.getElementById('app').style.display = 'block';
+    document.documentElement.classList.add('in-app'); document.body.classList.add('in-app');
+    const ls = document.getElementById('loadingScreen');
+    ls.classList.add('hidden'); ls.style.display = 'none';
 }
 
 function showLanding() {
     document.getElementById('landing-section').style.display = 'block';
     document.getElementById('app').style.display = 'none';
-    document.body.style.overflow = 'auto';
+    document.documentElement.classList.remove('in-app');document.body.classList.remove('in-app');window.scrollTo(0,0);
 }
 
 // ─────────────────────────────────────────────────────────────────
@@ -1282,7 +1348,7 @@ async function handleSignup(e) {
         if (data.token) {
             localStorage.setItem('ct_token', data.token);
             btn.textContent = '✓ Success!';
-            setTimeout(showApp, 400);
+            setTimeout(() => { closeSignup(); showApp(); }, 400);
         } else {
             showToast(data.error || 'Registration failed');
             btn.textContent = 'Create My Account →';
@@ -1404,17 +1470,14 @@ async function loadFeed() {
 // SPECIAL TAG DETECTION
 // ─────────────────────────────────────────────────────────────────
 function addSpecialTag(tagType) {
-    const specialConfig = SPECIAL_TAGS[tagType];
-    if (!specialConfig) return;
-    
-    // Remove any existing special tags (only one allowed)
+    if (!SPECIAL_TAGS[tagType]) return;
+    const had = postTags.includes(tagType);
+
+    // Only one post type at a time; tapping the active one turns it off
     postTags = postTags.filter(t => !SPECIAL_TAGS.hasOwnProperty(String(t).toLowerCase().trim()));
-    
-    // Add the new special tag
-    postTags.push(tagType);
+    if (!had) postTags.push(tagType);
     renderTagList();
-    
-    showToast(`${specialConfig.icon} Added #${tagType} tag`);
+    validatePost();
 }
 const SPECIAL_TAGS = {
     'research': { 
@@ -1504,8 +1567,8 @@ function renderPostCard(post) {
     
     const mediaHtml = post.media_url
         ? (post.media_type === 'video'
-            ? `<div class="video-container" onclick="toggleVideoPlayback(this)" data-playing="false" style="border-radius: 12px; overflow: hidden;">
-                <video class="post-media" src="${esc(post.media_url)}" loop playsinline muted preload="metadata" onloadedmetadata="this.currentTime=0.07" ontimeupdate="updateVideoProgress(this)"></video><div class="play-overlay"><div class="play-btn"></div></div><div class="video-controls" onclick="event.stopPropagation()"><div class="video-progress" onclick="seekVideo(event, this)"></div></div><button class="mute-btn" onclick="event.stopPropagation(); toggleMute(this)" title="Toggle mute">🔇</button></div>`: `<img class="post-media" src="${esc(post.media_url)}" loading="lazy" onclick="openPost(${post.id})" style="border-radius: 12px;">`): '';
+            ? `<div class="video-container" onclick="toggleVideoPlayback(this)" data-playing="false" style="border-radius: 0; overflow: hidden;">
+                <video class="post-media" src="${esc(post.media_url)}" loop playsinline muted preload="metadata" onloadedmetadata="this.currentTime=0.07" ontimeupdate="updateVideoProgress(this)"></video><div class="play-overlay"><div class="play-btn"></div></div><div class="video-controls" onclick="event.stopPropagation()"><div class="video-progress" onclick="seekVideo(event, this)"></div></div><button class="mute-btn" onclick="event.stopPropagation(); toggleMute(this)" title="Toggle mute">${ICON_MUTE}</button></div>`: `<img class="post-media" src="${esc(post.media_url)}" loading="lazy" onclick="openPost(${post.id})" style="border-radius: 0;">`): '';
 
     const commentPreview = post.latest_comment
         ? `<div class="post-comments-preview" onclick="openPost(${post.id})"><strong>${esc(post.latest_comment.username)}</strong> ${esc(post.latest_comment.text)}</div>`
@@ -1788,84 +1851,45 @@ async function submitComment() {
 // ─────────────────────────────────────────────────────────────────
 // CREATE POST
 // ─────────────────────────────────────────────────────────────────
+const CR_HINTS = {
+    none:     'Optional. Pick one to label your post.',
+    research: 'Academic papers, studies, findings and surveys.',
+    event:    'Campus events (virtual or physical), meetups, deadlines and programmes.',
+    task:     'Paid tasks, projects and to-dos.'
+};
+
 function openCreateModal() {
     postTags = [];
-    document.getElementById('tagList').innerHTML = '';
     document.getElementById('postCaption').value = '';
-    document.getElementById('fileInput').value = '';
-    
-    // Reset preview properly
-    const previewContainer = document.getElementById('filePreview');
-    previewContainer.style.display = 'none';
-    previewContainer.innerHTML = '<img id="previewImg" style="max-width:100%;border-radius:8px;max-height:200px;object-fit:cover;">';
-    
-    document.getElementById('shareBtn').disabled = true;
-    document.getElementById('shareBtn').style.opacity = '.4';
-    
-    // Add post type hints if not already present
-    const modalBody = document.querySelector('#createModal .modal-body');
-    let hintsSection = document.getElementById('postTypeHints');
-    
-    if (!hintsSection) {
-        const hintsHtml = `
-        <div id="postTypeHints" style="margin-bottom:14px;padding:14px;background:var(--elevated);border-radius:12px;border:1px solid var(--border);">
-            <div style="font-size:12px;font-weight:600;color:var(--text-secondary);margin-bottom:10px;display:flex;align-items:center;gap:6px;">
-                <span>💡</span> Post Type Tags
-            </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-                <button type="button" onclick="addSpecialTag('research')" style="display:flex;align-items:center;gap:6px;padding:8px 12px;background:rgba(0,208,132,0.1);color:#00d084;border:1px solid rgba(0,208,132,0.3);border-radius:20px;font-size:12px;font-weight:600;cursor:pointer;transition:all 0.2s;">
-                    🔬 #research
-                </button>
-                <button type="button" onclick="addSpecialTag('event')" style="display:flex;align-items:center;gap:6px;padding:8px 12px;background:rgba(240,148,51,0.1);color:#f09433;border:1px solid rgba(240,148,51,0.3);border-radius:20px;font-size:12px;font-weight:600;cursor:pointer;transition:all 0.2s;">
-                    📅 #event
-                </button>
-                <button type="button" onclick="addSpecialTag('task')" style="display:flex;align-items:center;gap:6px;padding:8px 12px;background:rgba(0,149,246,0.1);color:#0095f6;border:1px solid rgba(0,149,246,0.3);border-radius:20px;font-size:12px;font-weight:600;cursor:pointer;transition:all 0.2s;">
-                    ✅ #task
-                </button>
-            </div>
-            <div style="font-size:11px;color:var(--text-secondary);line-height:1.5;">
-                <strong>Research:</strong> Academic papers, studies, findings, surveys<br>
-                <strong>Event:</strong> Campus events(Virtual & Physical), meetups, deadlines, programmes<br>
-                <strong>Paid Task: </strong>projects, to-dos
-            </div>
-        </div>`;
-        modalBody.insertAdjacentHTML('afterbegin', hintsHtml);
-    }
-    
+    document.getElementById('tagInput').value = '';
+    clearFile(true);
+    renderTagList();
+    validatePost();
     document.getElementById('createModal').classList.add('active');
 }
 function closeCreateModal() {
     document.getElementById('createModal').classList.remove('active');
-    // Clean up hints section so it refreshes next time
-    const hints = document.getElementById('postTypeHints');
-    if (hints) hints.remove();
+}
+function clearFile(silent) {
+    document.getElementById('fileInput').value = '';
+    const prev = document.getElementById('filePreview');
+    prev.innerHTML = '';
+    prev.style.display = 'none';
+    document.getElementById('crDrop').style.display = 'flex';
+    if (!silent) validatePost();
 }
 function handleFileSelect(e) {
     const file = e.target.files[0];
     if (!file) return;
-    
-    const previewContainer = document.getElementById('filePreview');
-    const previewImg = document.getElementById('previewImg');
-    
-    // Create object URL for preview
+
+    const prev = document.getElementById('filePreview');
     const objectUrl = URL.createObjectURL(file);
-    
-    // Check if it's video or image
-    if (file.type.startsWith('video/')) {
-        // Replace img with video element
-        previewContainer.innerHTML = `
-            <video id="previewVideo" controls style="max-width:100%;border-radius:8px;max-height:200px;">
-                <source src="${objectUrl}" type="${file.type}">
-            </video>
-        `;
-    } else {
-        // Image preview
-        previewContainer.innerHTML = `
-            <img id="previewImg" style="max-width:100%;border-radius:8px;max-height:200px;object-fit:cover;" src="${objectUrl}">
-        `;
-    }
-    
-    previewContainer.style.display = 'block';
+    const media = file.type.startsWith('video/')
+        ? `<video src="${objectUrl}" controls playsinline></video>`
+        : `<img src="${objectUrl}" alt="">`;
+    prev.innerHTML = media + '<button type="button" class="cr-prev-x" onclick="clearFile()" aria-label="Remove"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>';
+    prev.style.display = 'block';
+    document.getElementById('crDrop').style.display = 'none';
     validatePost();
 }
 function addTag() {
@@ -1889,13 +1913,6 @@ function addTag() {
         return; 
     }
     
-    // Check if trying to add a special tag manually (redirect to special function)
-    if (SPECIAL_TAGS.hasOwnProperty(val)) {
-        addSpecialTag(val);
-        input.value = '';
-        return;
-    }
-    
     postTags.push(val);
     input.value = '';
     renderTagList();
@@ -1909,49 +1926,18 @@ function removeTag(tag) {
 function renderTagList() {
     const container = document.getElementById('tagList');
     if (!container) return;
-    
-    container.innerHTML = postTags.map(t => {
-        const lowerT = String(t).toLowerCase().trim();
-        const isSpecial = SPECIAL_TAGS.hasOwnProperty(lowerT);
-        const config = isSpecial ? SPECIAL_TAGS[lowerT] : null;
-        
-        if (isSpecial && config) {
-            return `<div class="tag-chip" style="
-                background: ${config.bg};
-                border: 1px solid ${config.border};
-                color: ${config.color};
-                font-weight: 700;
-            ">
-                ${config.icon} #${esc(t)}
-                <button onclick="removeTag('${esc(t)}')" style="color:${config.color};opacity:0.7;">×</button>
-            </div>`;
-        }
-        
-        return `<div class="tag-chip">#${esc(t)}<button onclick="removeTag('${esc(t)}')">×</button></div>`;
-    }).join('');
+
+    container.innerHTML = postTags
+        .map(t => `<div class="tag-chip">#${esc(t)}<button type="button" onclick="removeTag('${esc(t)}')" aria-label="Remove tag">×</button></div>`)
+        .join('');
 }
 function validatePost() {
-    const hasCaption = document.getElementById('postCaption').value.trim().length > 0;
+    const caption = document.getElementById('postCaption');
+    const hasCaption = caption.value.trim().length > 0;
     const hasFile = document.getElementById('fileInput').files.length > 0;
-    const hasSpecialTag = postTags.some(t => SPECIAL_TAGS.hasOwnProperty(String(t).toLowerCase().trim()));
-    
-    // Require caption for special posts (research/event/task need context)
-    const ok = (hasCaption || hasFile) && (!hasSpecialTag || hasCaption);
-    
-    const shareBtn = document.getElementById('shareBtn');
-    shareBtn.disabled = !ok;
-    shareBtn.style.opacity = ok ? '1' : '.4';
-    
-    // Update hint if special tag selected but no caption
-    if (hasSpecialTag && !hasCaption) {
-        const captionInput = document.getElementById('postCaption');
-        captionInput.placeholder = "Required: Describe your research, event, or task...";
-        captionInput.style.borderColor = '#f09433';
-    } else {
-        const captionInput = document.getElementById('postCaption');
-        captionInput.placeholder = "Write a caption…";
-        captionInput.style.borderColor = 'var(--border)';
-    }
+
+    const ok = (hasCaption || hasFile);
+    document.getElementById('shareBtn').disabled = !ok;
 }
 async function submitPost() {
     const btn = document.getElementById('shareBtn');
@@ -1959,16 +1945,7 @@ async function submitPost() {
     btn.textContent = 'Sharing…';
     btn.disabled = true;
 
-    // Check for special tag requirements
-    const hasSpecialTag = postTags.some(t => SPECIAL_TAGS.hasOwnProperty(String(t).toLowerCase().trim()));
     const caption = document.getElementById('postCaption').value.trim();
-    
-    if (hasSpecialTag && !caption) {
-        showToast('Research/Event/Task posts require a description');
-        btn.textContent = originalText;
-        btn.disabled = false;
-        return;
-    }
 
     const fd = new FormData();
     const file = document.getElementById('fileInput').files[0];
@@ -1981,16 +1958,7 @@ async function submitPost() {
         if (res.ok) {
             const data = await res.json();
             closeCreateModal();
-            
-            // Show success message based on post type
-            const specialType = postTags.find(t => SPECIAL_TAGS.hasOwnProperty(String(t).toLowerCase().trim()));
-            if (specialType) {
-                const config = SPECIAL_TAGS[specialType.toLowerCase()];
-                showToast(`${config.icon} ${config.label} post shared!`);
-            } else {
-                showToast('Post shared!');
-            }
-            
+            showToast('Post shared!');
             loadFeed();
             navigateTo('home');
         } else {
@@ -2009,98 +1977,189 @@ async function submitPost() {
 // ─────────────────────────────────────────────────────────────────
 // SEARCH
 // ─────────────────────────────────────────────────────────────────
-function resetSearchTabs() {
+const EX_ICONS = {
+    search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
+    people: '<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><path d="M17 4.5a4 4 0 010 7M22 21c0-3-1.6-5.6-4-6.6"/></svg>',
+    posts:  '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 15l5-5 5 5 3-3 5 5"/></svg>',
+    trend:  '<svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>',
+    arrow:  '<svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>',
+    heart:  '<svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.8-8 11-8 11z"/></svg>',
+    play:   '<svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg>'
+};
+
+function exEmpty(icon, title, sub) {
+    return `<div class="ex-empty"><div class="ex-empty-ico">${EX_ICONS[icon]}</div><h4>${title}</h4><p>${sub}</p></div>`;
+}
+
+function exSkeleton(kind) {
+    if (kind === 'grid') return '<div class="ex-grid">' + '<div class="ex-tile sk" style="border-radius:0"></div>'.repeat(12) + '</div>';
+    const row = `<div class="ex-person" style="pointer-events:none"><div class="sk" style="width:48px;height:48px;border-radius:50%"></div><div class="ex-person-main"><div class="sk sk-line" style="width:120px;margin-bottom:8px"></div><div class="sk sk-line sm" style="width:180px"></div></div><div class="sk" style="width:76px;height:34px;border-radius:999px"></div></div>`;
+    return row.repeat(6);
+}
+
+function setActiveSearchTab(type) {
+    currentSearchTab = type;
     document.querySelectorAll('.search-tab').forEach(t => t.classList.remove('active'));
-    document.getElementById('tab-trending').classList.add('active');
+    const t = document.getElementById('tab-' + type);
+    if (t) t.classList.add('active');
+}
+
+function updateClearBtn() {
+    const has = document.getElementById('searchInput').value.length > 0;
+    document.getElementById('exClear').classList.toggle('show', has);
+}
+
+function resetSearchTabs() {
+    setActiveSearchTab('trending');
     document.getElementById('searchInput').value = '';
+    updateClearBtn();
+}
+
+function clearSearch() {
+    const inp = document.getElementById('searchInput');
+    inp.value = '';
+    updateClearBtn();
+    showSearchIdle();
+    inp.focus();
+}
+
+function showSearchIdle() {
+    if (currentSearchTab === 'trending') loadTrending();
+    else if (currentSearchTab === 'people') document.getElementById('searchResults').innerHTML = exEmpty('people', 'Find people', 'Search by username, university, or course.');
+    else document.getElementById('searchResults').innerHTML = exEmpty('posts', 'Search posts', 'Look up topics, captions, or #tags.');
 }
 
 function onSearchInput() {
     clearTimeout(searchTimer);
+    updateClearBtn();
     const q = document.getElementById('searchInput').value.trim();
-    if (!q) { loadTrending(); return; }
+    if (!q) { showSearchIdle(); return; }
+    if (currentSearchTab === 'trending') setActiveSearchTab('posts');
     searchTimer = setTimeout(() => doSearch(q), 350);
 }
 
 function switchSearchTab(type, el) {
-    currentSearchTab = type;
-    document.querySelectorAll('.search-tab').forEach(t => t.classList.remove('active'));
-    el.classList.add('active');
+    setActiveSearchTab(type);
     const q = document.getElementById('searchInput').value.trim();
-    if (type === 'trending') loadTrending();
-    else if (q) doSearch(q);
+    if (type === 'trending') { loadTrending(); return; }
+    if (q) doSearch(q); else showSearchIdle();
 }
 
 async function loadTrending() {
     const el = document.getElementById('searchResults');
-    el.innerHTML = '<div style="padding:20px 16px;color:var(--text-secondary);font-size:13px;">Loading trends…</div>';
+    el.innerHTML = exSkeleton('rows');
     try {
         const res = await api('/api/search?type=trending');
         const tags = await res.json();
-        if (!tags.length) { el.innerHTML = '<div class="empty-state"><p>No trending tags yet</p></div>'; return; }
-        el.innerHTML = '<div style="padding:12px 16px;font-weight:600;font-size:13px;color:var(--text-secondary);">TRENDING</div>' +
-            tags.map((t,i) => `
-              <div style="padding:12px 16px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;cursor:pointer;" onclick="searchTag('${esc(t.name)}')">
-                <div>
-                  <div style="font-weight:600;font-size:14px;">#${esc(t.name)}</div>
-                  <div style="font-size:12px;color:var(--text-secondary);">${t.count} post${t.count!==1?'s':''}</div>
-                </div>
-                <div style="color:var(--text-secondary);font-size:12px;">#${i+1}</div>
-              </div>
-            `).join('');
-    } catch { el.innerHTML = '<div class="empty-state"><p>Failed to load</p></div>'; }
+        if (!Array.isArray(tags) || !tags.length) { el.innerHTML = exEmpty('trend', 'Nothing trending yet', 'Post with #tags and they will show up here.'); return; }
+        const cnt = t => `${t.count} post${t.count !== 1 ? 's' : ''}`;
+        const top = tags[0];
+        el.innerHTML =
+            `<div class="tr-hero" onclick="searchTag('${esc(top.name)}')">
+                <div class="tr-hero-tag">Top trending</div>
+                <div class="tr-hero-name">#${esc(top.name)}</div>
+                <div class="tr-hero-meta"><span>${cnt(top)}</span><span class="tr-hero-go">Explore ${EX_ICONS.arrow}</span></div>
+             </div>` +
+            (tags.length > 1 ? '<div class="ex-label">Trending now</div>' : '') +
+            tags.slice(1).map((t, i) => `
+              <div class="tr-row" onclick="searchTag('${esc(t.name)}')">
+                <span class="tr-rank">${String(i + 2).padStart(2, '0')}</span>
+                <div class="tr-main"><div class="tr-name">#${esc(t.name)}</div><div class="tr-count">${cnt(t)}</div></div>
+                ${EX_ICONS.arrow}
+              </div>`).join('');
+    } catch { el.innerHTML = exEmpty('trend', 'Could not load trends', 'Check your connection and try again.'); }
 }
 
 function searchTag(tag) {
     document.getElementById('searchInput').value = tag;
-    currentSearchTab = 'posts';
-    document.querySelectorAll('.search-tab').forEach(t => t.classList.remove('active'));
-    document.getElementById('tab-posts').classList.add('active');
+    updateClearBtn();
+    setActiveSearchTab('posts');
     doSearch(tag);
 }
 
 async function doSearch(q) {
     const el = document.getElementById('searchResults');
-    el.innerHTML = '<div style="padding:20px;text-align:center;color:var(--text-secondary);">Searching…</div>';
+    const people = currentSearchTab === 'people';
+    el.innerHTML = exSkeleton(people ? 'rows' : 'grid');
     try {
-        if (currentSearchTab === 'people') {
+        if (people) {
             const res = await api(`/api/search?q=${encodeURIComponent(q)}&type=people`);
             const users = await res.json();
-            if (!users.length) { el.innerHTML = '<div class="empty-state"><p>No people found</p></div>'; return; }
+            if (!Array.isArray(users) || !users.length) { el.innerHTML = exEmpty('people', 'No people found', `Nobody matched “${esc(q)}”. Try another name.`); return; }
             el.innerHTML = users.map(u => `
-              <div class="people-card" onclick="openUserPanel(${u.id})">
-                <img class="avatar" src="${u.avatar || `https://api.dicebear.com/7.x/initials/svg?seed=${esc(u.username)}`}" onerror="this.src='https://i.pravatar.cc/32'">
-                <div style="flex:1;">
-                  <div style="font-weight:600;font-size:14px;">@${esc(u.username)}</div>
-                  <div style="font-size:12px;color:var(--text-secondary);">${esc(u.university||'')} ${u.course?'· '+esc(u.course):''}</div>
+              <div class="ex-person" onclick="openUserPanel(${u.id})">
+                <img class="avatar" src="${u.avatar || `https://api.dicebear.com/7.x/initials/svg?seed=${esc(u.username)}`}" onerror="this.src='https://i.pravatar.cc/96'">
+                <div class="ex-person-main">
+                  <div class="ex-person-name">@${esc(u.username)}</div>
+                  <div class="ex-person-sub">${esc(u.university || '')}${u.course ? ' · ' + esc(u.course) : ''}</div>
                 </div>
-                <button onclick="event.stopPropagation();followFromSearch(${u.id},this)" style="background:${u.following?'transparent':'var(--text)'};color:${u.following?'var(--text-secondary)':'var(--bg)'};border:1px solid var(--border);padding:6px 14px;border-radius:16px;font-size:12px;font-weight:600;cursor:pointer;">${u.following?'Following':'Follow'}</button>
-              </div>
-            `).join('');
+                <button class="ex-follow ${u.following ? 'following' : ''}" onclick="event.stopPropagation();followFromSearch(${u.id},this)">${u.following ? 'Following' : 'Follow'}</button>
+              </div>`).join('');
         } else {
             const res = await api(`/api/search?q=${encodeURIComponent(q)}&type=posts`);
             const posts = await res.json();
-            if (!posts.length) { el.innerHTML = '<div class="empty-state"><p>No posts found</p></div>'; return; }
-            el.innerHTML = posts.map(p => `
-              <div style="display:flex;gap:10px;padding:12px 16px;border-bottom:1px solid var(--border);cursor:pointer;" onclick="openPost(${p.id})">
-                ${p.media_url ? `<img src="${esc(p.media_url)}" style="width:56px;height:56px;object-fit:cover;border-radius:6px;flex-shrink:0;">` : `<div style="width:56px;height:56px;background:var(--elevated);border-radius:6px;flex-shrink:0;"></div>`}
-                <div style="flex:1;min-width:0;">
-                  <div style="font-size:13px;line-height:1.4;margin-bottom:4px;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;">${esc(p.caption||'')}</div>
-                  <div style="font-size:11px;color:var(--text-secondary);">@${esc(p.username)} · ${p.likes_count||0} likes</div>
-                </div>
-              </div>
-            `).join('');
+            if (!Array.isArray(posts) || !posts.length) { el.innerHTML = exEmpty('posts', 'No posts found', `Nothing matched “${esc(q)}”. Try a different word or #tag.`); return; }
+            el.innerHTML = '<div class="ex-grid">' + posts.map(p => {
+                const video = p.media_type === 'video';
+                const media = p.media_url
+                    ? (video ? `<video src="${esc(p.media_url)}" muted playsinline preload="metadata"></video>` : `<img src="${esc(p.media_url)}" loading="lazy" alt="">`)
+                    : `<div class="ex-tile-text"><span>${esc(p.caption || '')}</span></div>`;
+                return `<div class="ex-tile" onclick="openPost(${p.id})">${media}
+                    ${video ? `<div class="ex-tile-badge">${EX_ICONS.play}</div>` : ''}
+                    <div class="ex-tile-meta">${EX_ICONS.heart}${p.likes_count || 0}</div></div>`;
+            }).join('') + '</div>';
         }
-    } catch { el.innerHTML = '<div class="empty-state"><p>Search failed</p></div>'; }
+    } catch { el.innerHTML = exEmpty('search', 'Search failed', 'Check your connection and try again.'); }
 }
 
 async function followFromSearch(userId, btn) {
-    const following = btn.textContent === 'Following';
+    const following = btn.classList.contains('following');
+    btn.classList.toggle('following', !following);
     btn.textContent = following ? 'Follow' : 'Following';
-    btn.style.background = following ? 'var(--text)' : 'transparent';
-    btn.style.color = following ? 'var(--bg)' : 'var(--text-secondary)';
     try { await api(`/api/users/${userId}/follow`, 'POST', { follow: !following }); }
-    catch { btn.textContent = following ? 'Following' : 'Follow'; }
+    catch { btn.classList.toggle('following', following); btn.textContent = following ? 'Following' : 'Follow'; }
+}
+
+// ─────────────────────────────────────────────────────────────────
+// NOTIFICATIONS
+// ─────────────────────────────────────────────────────────────────
+// ─────────────────────────────────────────────────────────────────
+// SHARED PAGE HELPERS
+// ─────────────────────────────────────────────────────────────────
+const PG_ICONS = Object.assign({}, EX_ICONS, {
+    bell:    '<svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg>',
+    chat:    '<svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg>',
+    comment: '<svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg>',
+    mark:    '<svg viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 011 1v17l-7-4.5L5 21V4a1 1 0 011-1z"/></svg>',
+    follow:  '<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><path d="M19 8v6M16 11h6"/></svg>',
+    like:    EX_ICONS.heart,
+    vote:    '<svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>'
+});
+
+function ctEmpty(icon, title, sub, cta) {
+    const btn = cta ? `<button class="btn-w" style="margin-top:20px;height:40px;border-radius:10px;font-size:13.5px" onclick="${cta.fn}">${cta.label}</button>` : '';
+    return `<div class="ex-empty"><div class="ex-empty-ico">${PG_ICONS[icon]}</div><h4>${title}</h4><p>${sub}</p>${btn}</div>`;
+}
+
+function skRows(n, thumb) {
+    const row = `<div class="sk-row" style="pointer-events:none"><div class="sk sk-avatar"></div><div class="sk-lines"><div class="sk sk-line" style="width:42%"></div><div class="sk sk-line sm" style="width:72%"></div></div>${thumb ? '<div class="sk sk-thumb"></div>' : ''}</div>`;
+    return row.repeat(n);
+}
+
+function skGrid(n) {
+    return '<div class="pf-grid">' + '<div class="pf-cell sk" style="border-radius:0"></div>'.repeat(n) + '</div>';
+}
+
+function gridCell(p) {
+    const video = p.media_type === 'video';
+    const media = p.media_url
+        ? (video ? `<video src="${esc(p.media_url)}" muted playsinline preload="metadata"></video>` : `<img src="${esc(p.media_url)}" loading="lazy" alt="">`)
+        : `<div class="pf-cell-text"><span>${esc(p.caption || '')}</span></div>`;
+    return `<div class="pf-cell" onclick="openPost(${p.id})">${media}${video ? `<div class="pf-cell-badge">${PG_ICONS.play}</div>` : ''}</div>`;
+}
+
+function avatarOf(u) {
+    return u.avatar || `https://api.dicebear.com/7.x/initials/svg?seed=${encodeURIComponent(u.username || 'user')}`;
 }
 
 // ─────────────────────────────────────────────────────────────────
@@ -2108,6 +2167,7 @@ async function followFromSearch(userId, btn) {
 // ─────────────────────────────────────────────────────────────────
 async function loadNotifications() {
     const el = document.getElementById('notificationsList');
+    if (!el.innerHTML.trim()) el.innerHTML = skRows(7, true);
     try {
         const res = await api('/api/notifications');
         const notifs = await res.json();
@@ -2118,20 +2178,26 @@ async function loadNotifications() {
         if (unread > 0) { badge.textContent = unread; badge.classList.remove('hidden'); }
         else badge.classList.add('hidden');
 
-        if (!notifs.length) { el.innerHTML = '<div class="empty-state"><div>🔔</div><p>No notifications yet</p></div>'; return; }
+        if (!notifs.length) {
+            el.innerHTML = ctEmpty('bell', 'No notifications yet', 'Likes, comments and new followers will show up here.');
+            return;
+        }
 
-        const icons = { like: '❤️', comment: '💬', follow: '👤', vote: '⬆️' };
-        el.innerHTML = notifs.map(n => `
-          <div class="notif-item ${n.read?'':'unread'}" onclick="markNotifRead(${n.id},this)">
-            <div class="notif-icon">${icons[n.type]||'🔔'}</div>
-            <div class="notif-content">
-              <div class="notif-text"><strong>${esc(n.actor_username)}</strong> ${esc(n.message)}</div>
-              <div class="notif-time">${timeAgo(n.created_at)}</div>
+        const row = n => `
+          <div class="nt ${n.read ? '' : 'unread'}" onclick="markNotifRead(${n.id},this)">
+            <div class="nt-ico">${PG_ICONS[n.type] || PG_ICONS.bell}</div>
+            <div class="nt-main">
+              <div class="nt-text"><b>${esc(n.actor_username)}</b> ${esc(n.message)}</div>
+              <div class="nt-time">${timeAgo(n.created_at)}</div>
             </div>
-            ${n.post_image ? `<img src="${esc(n.post_image)}" style="width:40px;height:40px;object-fit:cover;border-radius:4px;flex-shrink:0;">` : ''}
-          </div>
-        `).join('');
-    } catch { el.innerHTML = '<div class="empty-state"><p>Failed to load notifications</p></div>'; }
+            ${n.post_image ? `<img class="nt-thumb" src="${esc(n.post_image)}" alt="">` : ''}
+          </div>`;
+        const fresh = notifs.filter(n => !n.read);
+        const older = notifs.filter(n => n.read);
+        el.innerHTML =
+            (fresh.length ? '<div class="nt-group">New</div>' + fresh.map(row).join('') : '') +
+            (older.length ? '<div class="nt-group">Earlier</div>' + older.map(row).join('') : '');
+    } catch { el.innerHTML = ctEmpty('bell', 'Couldn’t load notifications', 'Check your connection and try again.'); }
 }
 
 async function markNotifRead(id, el) {
@@ -2142,7 +2208,7 @@ async function markNotifRead(id, el) {
 async function markAllRead() {
     try {
         await api('/api/notifications/read-all', 'POST');
-        document.querySelectorAll('.notif-item.unread').forEach(el => el.classList.remove('unread'));
+        document.querySelectorAll('.nt.unread').forEach(el => el.classList.remove('unread'));
         document.getElementById('notifBadgeDrawer').classList.add('hidden');
         showToast('All marked as read');
     } catch { showToast('Failed'); }
@@ -2153,32 +2219,58 @@ async function markAllRead() {
 // ─────────────────────────────────────────────────────────────────
 async function loadConversations() {
     const el = document.getElementById('conversationsList');
+    if (!convCache.length) el.innerHTML = skRows(6);
     try {
         const res = await api('/api/conversations');
         const convs = await res.json();
+        convCache = Array.isArray(convs) ? convs : [];
 
         // Chat badge
-        const totalUnread = convs.reduce((s,c) => s + (c.unread_count||0), 0);
+        const totalUnread = convCache.reduce((s, c) => s + (c.unread_count || 0), 0);
         const badge = document.getElementById('chatBadge');
         if (totalUnread > 0) badge.classList.remove('hidden');
         else badge.classList.add('hidden');
 
-        if (!convs.length) { el.innerHTML = '<div class="empty-state"><div>💬</div><p>No messages yet</p></div>'; return; }
+        const q = document.getElementById('convSearch');
+        filterConversations(q ? q.value : '');
+    } catch { el.innerHTML = ctEmpty('chat', 'Couldn’t load messages', 'Check your connection and try again.'); }
+}
 
-        el.innerHTML = convs.map(c => `
-          <div class="chat-list-item" onclick="openChatPanel(${c.id},'${esc(c.partner_name)}','${esc(c.partner_avatar||'')}',${c.partner_id||0})">
-            <img class="avatar" style="width:44px;height:44px;" src="${c.partner_avatar || `https://api.dicebear.com/7.x/initials/svg?seed=${esc(c.partner_name)}`}" onerror="this.src='https://i.pravatar.cc/44'">
-            <div class="chat-info">
-              <div class="chat-name">${esc(c.partner_name)}</div>
-              <div class="chat-preview">${esc(c.last_message||'No messages yet')}</div>
-            </div>
-            <div class="chat-meta">
-              <span class="chat-time">${timeAgo(c.last_message_at)}</span>
-              ${c.unread_count > 0 ? `<span class="unread-badge">${c.unread_count}</span>` : ''}
-            </div>
-          </div>
-        `).join('');
-    } catch { el.innerHTML = '<div class="empty-state"><p>Failed to load messages</p></div>'; }
+let convCache = [];
+
+function filterConversations(q) {
+    const el = document.getElementById('conversationsList');
+    q = (q || '').trim().toLowerCase();
+    if (!convCache.length) {
+        el.innerHTML = ctEmpty('chat', 'No messages yet', 'Find someone on Explore and say hi.', { label: 'Find people', fn: "navigateTo('search')" });
+        return;
+    }
+    const list = q ? convCache.filter(c => (c.partner_name || '').toLowerCase().includes(q)) : convCache;
+    if (!list.length) { el.innerHTML = ctEmpty('search', 'No matches', 'No conversation matches “' + esc(q) + '”.'); return; }
+    el.innerHTML = list.map(c => {
+        const seen = c.last_message_mine && c.last_message_read;
+        const sentByMe = !!c.last_message_mine;
+        const ticks = sentByMe
+            ? `<svg class="wa-tick ${seen ? 'wa-tick-read' : ''}" viewBox="0 0 16 11" width="15" height="11"><path d="M1 5.5 4.5 9 11 1.3M5.5 9 12 1.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`
+            : '';
+        return `
+      <div class="cv ${c.unread_count > 0 ? 'unread' : ''}" onclick="openConv(${c.id})">
+        <img class="avatar" src="${c.partner_avatar || `https://api.dicebear.com/7.x/initials/svg?seed=${encodeURIComponent(c.partner_name || 'user')}`}" onerror="this.src='https://i.pravatar.cc/104'" alt="">
+        <div class="cv-main">
+          <div class="cv-name">${esc(c.partner_name)}</div>
+          <div class="cv-last">${ticks}${esc(c.last_message || 'No messages yet')}</div>
+        </div>
+        <div class="cv-side">
+          <span class="cv-time">${timeAgo(c.last_message_at)}</span>
+          ${c.unread_count > 0 ? `<span class="cv-count">${c.unread_count}</span>` : ''}
+        </div>
+      </div>`;
+    }).join('');
+}
+
+function openConv(id) {
+    const c = convCache.find(x => x.id === id);
+    if (c) openChatPanel(c.id, c.partner_name, c.partner_avatar || '', c.partner_id || 0);
 }
 
 function openChatPanel(convId, partnerName, partnerAvatar, partnerId) {
@@ -2209,20 +2301,16 @@ async function loadMessages(convId) {
 
 function renderMessages(msgs) {
     const el = document.getElementById('chatMessagesArea');
-    if (!msgs.length) { el.innerHTML = '<div class="empty-state"><p>Say hi! 👋</p></div>'; return; }
+    if (!msgs.length) { el.innerHTML = '<div class="cp-empty">No messages yet. Say hi.</div>'; return; }
     el.innerHTML = msgs.map(m => {
         const sent = currentUser && m.sender_id === currentUser.id;
-        const readStatus = sent ? `<svg class="read-receipt ${m.is_read?'read':''}" viewBox="0 0 16 15" fill="none" style="width:14px;height:14px;margin-left:4px;display:inline-block;vertical-align:middle"><path d="M1 7.5L5 11.5L15 1.5" stroke="${m.is_read?'#00d084':'#666'}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 11.5L15 4.5" stroke="${m.is_read?'#00d084':'#666'}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="${m.is_read?'opacity:1':'opacity:0'}"/></svg>` : '';
-        return `<div>
-          <div class="msg-bubble ${sent ? 'msg-outgoing' : 'msg-incoming'}">${esc(m.content)}${readStatus}</div>
-          <div class="msg-time ${sent?'':'left'}">${timeAgo(m.created_at)}</div>
+        return `<div class="msg-row ${sent ? 'out' : ''}">
+          <div class="msg-bubble ${sent ? 'msg-outgoing' : 'msg-incoming'}">${esc(m.content)}</div>
+          <div class="msg-time">${timeAgo(m.created_at)}${sent && m.is_read ? ' · Seen' : ''}</div>
         </div>`;
     }).join('');
     el.scrollTop = el.scrollHeight;
 }
-
-
-
 
 let lastMsgCount = 0;
 async function pollMessages(convId) {
@@ -2247,7 +2335,9 @@ async function sendMessage() {
     // Optimistic UI
     const el = document.getElementById('chatMessagesArea');
     const temp = document.createElement('div');
-    temp.innerHTML = `<div><div class="msg-bubble msg-outgoing">${esc(content)}</div><div class="msg-time">now</div></div>`;
+    temp.innerHTML = `<div class="msg-row out"><div class="msg-bubble msg-outgoing">${esc(content)}</div><div class="msg-time">now</div></div>`;
+    const empty = el.querySelector('.cp-empty');
+    if (empty) empty.remove();
     el.appendChild(temp.firstChild);
     el.scrollTop = el.scrollHeight;
 
@@ -2260,13 +2350,20 @@ async function sendMessage() {
 // ─────────────────────────────────────────────────────────────────
 // USER PANEL (view other users)
 // ─────────────────────────────────────────────────────────────────
+function setFollowBtn(btn, following) {
+    btn.dataset.following = following ? '1' : '0';
+    btn.textContent = following ? 'Following' : 'Follow';
+    btn.classList.toggle('btn-o', following);
+}
+
 async function openUserPanel(userId) {
     if (!userId || (currentUser && userId === currentUser.id)) {
         navigateTo('profile'); return;
     }
     currentViewUserId = userId;
     document.getElementById('userPanel').classList.add('open');
-    document.getElementById('userPanelGrid').innerHTML = '<div style="padding:20px;text-align:center;"><div class="spinner"></div></div>';
+    document.getElementById('userPanelGrid').innerHTML = skGrid(9);
+    ['userPanelUsername', 'userPanelFullName', 'userPanelUni', 'userPanelBio'].forEach(id => document.getElementById(id).textContent = '');
 
     try {
         const [profileRes, postsRes] = await Promise.all([
@@ -2276,33 +2373,20 @@ async function openUserPanel(userId) {
         const user  = await profileRes.json();
         const posts = await postsRes.json();
 
-        document.getElementById('userPanelUsername').textContent  = '@' + (user.username||'');
-        document.getElementById('userPanelAvatar').src            = user.avatar || `https://api.dicebear.com/7.x/initials/svg?seed=${esc(user.username)}`;
-        document.getElementById('userPanelFullName').textContent  = user.full_name || user.username;
-        document.getElementById('userPanelUni').textContent       = user.university || '';
-        document.getElementById('userPanelCourse').textContent    = user.course || '';
+        document.getElementById('userPanelUsername').textContent  = '@' + (user.username || '');
+        document.getElementById('userPanelAvatar').src            = avatarOf(user);
+        document.getElementById('userPanelFullName').textContent  = user.full_name || user.username || '';
+        document.getElementById('userPanelUni').textContent       = [user.university, user.course].filter(Boolean).join(' · ');
         document.getElementById('userPanelBio').textContent       = user.bio || '';
         document.getElementById('userPanelPosts').textContent     = user.posts_count || 0;
         document.getElementById('userPanelFollowers').textContent = user.followers_count || 0;
         document.getElementById('userPanelFollowing').textContent = user.following_count || 0;
 
-        const followBtn = document.getElementById('userPanelFollowBtn');
-        followBtn.textContent = user.is_following ? 'Unfollow' : 'Follow';
-        followBtn.style.background = user.is_following ? 'transparent' : 'var(--text)';
-        followBtn.style.color      = user.is_following ? 'var(--text)' : 'var(--bg)';
-        followBtn.style.border     = user.is_following ? '1px solid var(--border)' : 'none';
+        setFollowBtn(document.getElementById('userPanelFollowBtn'), !!user.is_following);
 
-        if (Array.isArray(posts) && posts.length) {
-            document.getElementById('userPanelGrid').innerHTML = posts.map(p => `
-              <div class="grid-item" onclick="openPost(${p.id})">
-                ${p.media_url
-                  ? `<img src="${esc(p.media_url)}" loading="lazy">`
-                  : `<div class="grid-item-placeholder">📝</div>`}
-              </div>
-            `).join('');
-        } else {
-            document.getElementById('userPanelGrid').innerHTML = '<div class="empty-state"><p>No posts yet</p></div>';
-        }
+        document.getElementById('userPanelGrid').innerHTML = (Array.isArray(posts) && posts.length)
+            ? posts.map(gridCell).join('')
+            : ctEmpty('posts', 'No posts yet', 'When they post, it will show up here.');
     } catch {
         showToast('Failed to load profile');
         closeUserPanel();
@@ -2317,18 +2401,16 @@ function closeUserPanel() {
 async function toggleFollowUser() {
     if (!currentViewUserId) return;
     const btn = document.getElementById('userPanelFollowBtn');
-    const following = btn.textContent === 'Unfollow';
-    btn.textContent = following ? 'Follow' : 'Unfollow';
-    btn.style.background = following ? 'var(--text)' : 'transparent';
-    btn.style.color      = following ? 'var(--bg)' : 'var(--text)';
+    const fc  = document.getElementById('userPanelFollowers');
+    const following = btn.dataset.following === '1';
+    setFollowBtn(btn, !following);
+    fc.textContent = Math.max(0, (parseInt(fc.textContent) || 0) + (following ? -1 : 1));
     try {
         await api(`/api/users/${currentViewUserId}/follow`, 'POST', { follow: !following });
-        // Update follower count
-        const fc = document.getElementById('userPanelFollowers');
-        fc.textContent = parseInt(fc.textContent||0) + (following ? -1 : 1);
-        showToast(following ? 'Unfollowed' : 'Following!');
+        showToast(following ? 'Unfollowed' : 'Following');
     } catch {
-        btn.textContent = following ? 'Unfollow' : 'Follow';
+        setFollowBtn(btn, following);
+        fc.textContent = Math.max(0, (parseInt(fc.textContent) || 0) + (following ? 1 : -1));
         showToast('Failed');
     }
 }
@@ -2349,37 +2431,41 @@ async function startMessageUser() {
 // ─────────────────────────────────────────────────────────────────
 // OWN PROFILE
 // ─────────────────────────────────────────────────────────────────
+function paintProfile() {
+    const u = currentUser;
+    document.getElementById('profileFullName').textContent = u.full_name || u.username || '';
+    document.getElementById('profileUsername').textContent = u.username ? '@' + u.username : '';
+    document.getElementById('profileMeta').textContent     = [u.university, u.course].filter(Boolean).join(' · ');
+    document.getElementById('profileBio').textContent      = u.bio || '';
+    document.getElementById('profileAvatar').src           = avatarOf(u);
+    document.getElementById('statPosts').textContent       = u.posts_count || 0;
+    document.getElementById('statFollowers').textContent   = u.followers_count || 0;
+    document.getElementById('statFollowing').textContent   = u.following_count || 0;
+}
+
 async function loadProfile() {
     if (!currentUser) return;
+    paintProfile();
     // Refresh from API
     try {
         const res = await api('/api/me');
         currentUser = await res.json();
+        paintProfile();
     } catch { /* use cached */ }
-
-    document.getElementById('profileUsername').textContent  = currentUser.username || '';
-    document.getElementById('profileUniversity').textContent = currentUser.university || '';
-    document.getElementById('profileCourse').textContent    = currentUser.course || '';
-    document.getElementById('profileBio').textContent       = currentUser.bio || '';
-    document.getElementById('profileAvatar').src            = currentUser.avatar || `https://api.dicebear.com/7.x/initials/svg?seed=${esc(currentUser.username)}`;
-    document.getElementById('statPosts').textContent        = currentUser.posts_count || 0;
-    document.getElementById('statFollowers').textContent    = currentUser.followers_count || 0;
-    document.getElementById('statFollowing').textContent    = currentUser.following_count || 0;
-
     loadProfileGrid(currentUser.id);
 }
 
 async function loadProfileGrid(userId) {
     const grid = document.getElementById('profileGrid');
+    if (!grid.children.length) grid.innerHTML = '<div class="pf-cell sk" style="border-radius:0"></div>'.repeat(9);
     try {
         const res = await api(`/api/users/${userId}/posts`);
         const posts = await res.json();
-        if (!posts.length) { grid.innerHTML = '<div class="empty-state" style="grid-column:1/-1;"><div>📷</div><p>No posts yet</p></div>'; return; }
-        grid.innerHTML = posts.map(p => `
-          <div class="grid-item" onclick="openPost(${p.id})">
-            ${p.media_url ? `<img src="${esc(p.media_url)}" loading="lazy">` : `<div class="grid-item-placeholder">📝</div>`}
-          </div>
-        `).join('');
+        if (!Array.isArray(posts) || !posts.length) {
+            grid.innerHTML = ctEmpty('posts', 'No posts yet', 'Share your first post and it will show up here.', { label: 'Create a post', fn: 'openCreateModal()' });
+            return;
+        }
+        grid.innerHTML = posts.map(gridCell).join('');
     } catch { grid.innerHTML = ''; }
 }
 
@@ -2451,8 +2537,11 @@ async function saveProfile() {
 // ─────────────────────────────────────────────────────────────────
 function loadSettings() {
     if (!currentUser) return;
-    document.getElementById('privacyToggle').classList.toggle('on', currentUser.is_private);
-    isPrivate = currentUser.is_private;
+    document.getElementById('privacyToggle').classList.toggle('on', !!currentUser.is_private);
+    isPrivate = !!currentUser.is_private;
+    document.getElementById('stAvatar').src = avatarOf(currentUser);
+    document.getElementById('stName').textContent = currentUser.full_name || currentUser.username || '';
+    document.getElementById('stHandle').textContent = currentUser.username ? '@' + currentUser.username : '';
 }
 
 async function togglePrivacy() {
@@ -2502,22 +2591,19 @@ async function submitChangePassword() {
 // ─────────────────────────────────────────────────────────────────
 async function loadSaved() {
     const el = document.getElementById('savedContainer');
-    el.innerHTML = '<div style="padding:20px;text-align:center;color:var(--text-secondary);">Loading…</div>';
+    const count = document.getElementById('savedCount');
+    if (!el.children.length) el.innerHTML = skGrid(9);
     try {
         const res = await api('/api/bookmarks');
         const posts = await res.json();
-        if (!posts.length) { el.innerHTML = '<div class="empty-state"><div>🔖</div><p>No saved posts yet</p></div>'; return; }
-        el.innerHTML = posts.map(p => `
-          <div style="display:flex;gap:12px;padding:12px 16px;border-bottom:1px solid var(--border);cursor:pointer;" onclick="openPost(${p.id})">
-            ${p.media_url ? `<img src="${esc(p.media_url)}" style="width:60px;height:60px;object-fit:cover;border-radius:8px;flex-shrink:0;">` : `<div style="width:60px;height:60px;background:var(--elevated);border-radius:8px;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:var(--text-secondary);font-size:20px;">📝</div>`}
-            <div style="flex:1;min-width:0;">
-              <div style="font-weight:600;font-size:13px;margin-bottom:2px;">@${esc(p.username)}</div>
-              <div style="font-size:13px;color:var(--text-secondary);overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;">${esc(p.caption||'(no caption)')}</div>
-              <div style="font-size:11px;color:var(--text-secondary);margin-top:4px;">${p.likes_count||0} likes · ${timeAgo(p.created_at)}</div>
-            </div>
-          </div>
-        `).join('');
-    } catch { el.innerHTML = '<div class="empty-state"><p>Failed to load saved posts</p></div>'; }
+        if (!Array.isArray(posts) || !posts.length) {
+            count.textContent = '';
+            el.innerHTML = ctEmpty('mark', 'Nothing saved yet', 'Tap the bookmark on a post to keep it here.');
+            return;
+        }
+        count.textContent = posts.length + (posts.length === 1 ? ' post' : ' posts');
+        el.innerHTML = '<div class="pf-grid">' + posts.map(gridCell).join('') + '</div>';
+    } catch { el.innerHTML = ctEmpty('mark', 'Couldn’t load saved posts', 'Check your connection and try again.'); }
 }
 
 // ─────────────────────────────────────────────────────────────────
@@ -2560,6 +2646,27 @@ function closeMob() {
 function openSignin() { document.getElementById('signinModal').classList.add('open'); }
 function closeSignin() { document.getElementById('signinModal').classList.remove('open'); }
 function closeSigninOutside(e) { if (e.target === document.getElementById('signinModal')) closeSignin(); }
+const SUPPORT_EMAIL = 'Oshifalaisrael@gmail.com'; // founder email, used in Terms, Privacy and Contact Support
+const LEGAL_DOCS = {
+    terms:   { tag: 'Legal',   title: 'Terms of Service', meta: 'Last updated: December 19, 2026' },
+    privacy: { tag: 'Legal',   title: 'Privacy Policy',   meta: 'Last updated: December 19, 2026' },
+    support: { tag: 'Support', title: 'Contact Support',  meta: 'We usually reply by email' }
+};
+function openLegal(key) {
+    const d = LEGAL_DOCS[key]; if (!d) return;
+    document.querySelectorAll('.legal-doc').forEach(el => el.classList.toggle('active', el.id === 'doc-' + key));
+    document.getElementById('legalTag').textContent = d.tag;
+    document.getElementById('legalTitle').textContent = d.title;
+    document.getElementById('legalMeta').textContent = d.meta;
+    document.querySelectorAll('.js-support-email').forEach(a => { a.textContent = SUPPORT_EMAIL; a.href = 'mailto:' + SUPPORT_EMAIL; });
+    document.getElementById('legalBody').scrollTop = 0;
+    document.getElementById('legalModal').classList.add('open');
+}
+function closeLegal() { document.getElementById('legalModal').classList.remove('open'); }
+function closeLegalOutside(e) { if (e.target === document.getElementById('legalModal')) closeLegal(); }
+function openSignup() { document.getElementById('signupModal').classList.add('open'); }
+function closeSignup() { document.getElementById('signupModal').classList.remove('open'); }
+function closeSignupOutside(e) { if (e.target === document.getElementById('signupModal')) closeSignup(); }
 
 function toggleFAQ(btn) {
     const item = btn.closest('.faq-item');
@@ -2670,28 +2777,13 @@ const ro = new IntersectionObserver(entries => {
 }, { threshold: 0.1 });
 document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
 
-// Counter
-const co = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        const el = e.target;
-        const target = parseInt(el.dataset.count);
-        const suffix = el.dataset.suffix||'+';
-        let n=0, step=Math.ceil(target/70);
-        const t = setInterval(()=>{
-            n+=step; if(n>=target){n=target;clearInterval(t);}
-            el.textContent = target>=10000 ? Math.floor(n/1000)+'K'+suffix : n+suffix;
-        },28);
-        co.unobserve(el);
-    });
-},{ threshold: 0.5 });
-document.querySelectorAll('.stat-n').forEach(el => co.observe(el));
-
 // Escape key
 document.addEventListener('keydown', e => {
     if (e.key === 'Escape') {
         closeCreateModal();
+        closeLegal();
         closeSignin();
+        closeSignup();
         closePostModal();
         closeEditProfile();
         closeChangePassword();
@@ -2704,7 +2796,8 @@ document.addEventListener('keydown', e => {
 // INIT
 // ─────────────────────────────────────────────────────────────────
 document.addEventListener('DOMContentLoaded', () => {
-    if (localStorage.getItem('ct_token')) showApp();
+    if (PREVIEW_INTERNAL) showAppPreview();
+    else if (localStorage.getItem('ct_token')) showApp();
     else showLanding();
 });
 function toggleVideoPlayback(container){
@@ -2742,7 +2835,7 @@ function updateVideoProgress(video){
 function toggleMute(btn) {
     const video = btn.closest('.video-container').querySelector('video');
     video.muted = !video.muted;
-    btn.textContent = video.muted ? '🔇' : '🔊';
+    btn.innerHTML = video.muted ? ICON_MUTE : ICON_UNMUTE;
 }
 function seekVideo(event, progressBar){
     event.stopPropagation();
@@ -2798,5 +2891,297 @@ function formatFollowers(num){
 }
 
 </script>
+
+<style id="responsive-patch">
+/* ===== RESPONSIVE PATCH: layout only, no visual redesign ===== */
+:root{--col:480px;--nav-h:60px;--sab:env(safe-area-inset-bottom,0px);--sat:env(safe-area-inset-top,0px)}
+@media(min-width:768px){:root{--col:620px}}
+img,video,canvas,svg{max-width:100%}
+input,select,textarea{font-size:16px} /* stops iOS zoom-on-focus */
+/* touch devices: no custom cursor */
+@media(hover:none),(pointer:coarse){body,*{cursor:auto!important}#cur-dot,#cur-ring{display:none!important}}
+/* app shell: real viewport height + fluid width */
+#app{width:100%;max-width:var(--col);height:100vh;height:100dvh}
+@media(min-width:481px){body:not(.in-app){display:block}body.in-app{display:flex;justify-content:center;align-items:stretch}}
+.scroll-container{height:calc(100vh - var(--nav-h) - var(--sab));height:calc(100dvh - var(--nav-h) - var(--sab));-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding-bottom:calc(80px + var(--sab))}
+.bottom-nav{max-width:var(--col);height:calc(var(--nav-h) + var(--sab));padding-bottom:var(--sab)}
+.top-header{top:calc(10px + var(--sat))}
+#chatPanel,#userPanel{max-width:var(--col);height:100vh;height:100dvh}
+.drawer{width:min(280px,82vw);height:100vh;height:100dvh}
+.nav-item,.drawer-item,.action-btn,.vote-btn,.menu-btn{min-width:44px;min-height:44px}
+.action-btn{justify-content:center}
+.caption,.chat-preview,.username{overflow-wrap:anywhere}
+.modal-content{max-height:90vh;max-height:90dvh;overflow-y:auto;-webkit-overflow-scrolling:touch}
+/* landing page on phones */
+#hero{min-height:100vh;min-height:100svh}
+@media(max-width:768px){
+ nav{padding:.9rem 5%}
+ .nav-logo{font-size:1.25rem}
+ .nav-actions{gap:.4rem}
+ .nav-cta{padding:.5rem .85rem;font-size:.68rem}
+ #hero{padding:6.5rem 5% 3rem;gap:2rem;min-height:auto}
+ .hero-h{font-size:clamp(1.6rem,7vw,2.2rem)}
+ .feat-card{padding:1.6rem 1.3rem}
+ .step{padding:1.5rem 1.3rem}
+ #features,#how,#about,#faq{padding:3.5rem 5%}
+ .sec-head{margin-bottom:2rem}
+ .form-row{grid-template-columns:1fr;gap:1.3rem}
+ .modal-content{padding:1.5rem 1.25rem}
+ .modal-content.modal-legal{padding:0}
+ .legal-head{padding:1.3rem 1.25rem 1rem}
+ .legal-body{padding:1rem 1.25rem 1.5rem}
+ .modal-content{padding:1.75rem 1.25rem;width:92%}
+ section{max-width:100vw}
+ .Popularconsumption{width:90vw}
+}
+@media(max-width:380px){.foot-grid{grid-template-columns:1fr}}
+
+/* ═════════ Skeleton loaders (shimmer) ═════════ */
+.sk{position:relative;overflow:hidden;background:#151515;border-radius:6px}
+.sk::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(100deg,transparent 15%,rgba(255,255,255,.10) 50%,transparent 85%);animation:skSweep 1.4s cubic-bezier(.4,0,.2,1) infinite}
+@keyframes skSweep{to{transform:translateX(100%)}}
+.sk-post{padding:14px 0 18px;border-bottom:1px solid #141414}
+.sk-head{display:flex;align-items:center;gap:12px;padding:0 16px 12px}
+.sk-avatar{width:36px;height:36px;border-radius:50%;flex-shrink:0}
+.sk-lines{flex:1;display:flex;flex-direction:column;gap:7px}
+.sk-line{height:11px;border-radius:6px}
+.sk-line.sm{height:9px}
+.sk-media{width:100%;aspect-ratio:4/5;border-radius:0}
+.sk-actions{display:flex;gap:14px;padding:14px 16px 10px;align-items:center}
+.sk-circle{width:24px;height:24px;border-radius:50%}
+.sk-actions .sk-right{margin-left:auto}
+.sk-body{padding:0 16px;display:flex;flex-direction:column;gap:8px}
+
+/* ═════════ Explore ═════════ */
+#page-search{min-height:100%}
+.ex-top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.88);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);padding:14px 16px 12px;border-bottom:1px solid #141414}
+.ex-search{position:relative;display:flex;align-items:center}
+.ex-search>svg.ex-ico{position:absolute;left:14px;width:18px;height:18px;stroke:#777;fill:none;stroke-width:2;stroke-linecap:round;pointer-events:none;transition:stroke .2s}
+.ex-search:focus-within>svg.ex-ico{stroke:#fff}
+.ex-search input[type="text"]{margin:0;height:46px;padding:0 44px 0 44px;background:#111;border:1px solid #232323;border-radius:14px;font-size:15px;color:#fff;transition:border-color .2s,background .2s}
+.ex-search input[type="text"]:focus{border-color:#555;background:#0c0c0c}
+.ex-search input[type="text"]::placeholder{color:#6b6b6b}
+.ex-clear{position:absolute;right:10px;width:26px;height:26px;border-radius:50%;border:none;background:#2a2a2a;color:#fff;display:none;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.ex-clear.show{display:flex}
+.ex-clear svg{width:12px;height:12px;stroke:#fff;stroke-width:2.6;stroke-linecap:round;fill:none}
+.ex-tabs{display:flex;gap:8px;margin-top:12px;overflow-x:auto;scrollbar-width:none}
+.ex-tabs::-webkit-scrollbar{display:none}
+.search-tab{flex:none;padding:8px 18px;border-radius:999px;border:1px solid #262626;background:transparent;color:#a8a8a8;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s}
+.search-tab.active{background:#fff;color:#000;border-color:#fff}
+.ex-results{padding-bottom:24px}
+.ex-label{padding:20px 16px 10px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#6b6b6b}
+
+.tr-hero{margin:16px 16px 4px;padding:22px 20px;border:1px solid #262626;border-radius:20px;background:linear-gradient(160deg,#141414,#0a0a0a);cursor:pointer;position:relative;overflow:hidden;transition:transform .15s,border-color .2s}
+.tr-hero:active{transform:scale(.985);border-color:#444}
+.tr-hero-tag{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#8a8a8a}
+.tr-hero-name{font-family:var(--font-display);font-size:30px;font-weight:700;letter-spacing:-.02em;margin:10px 0 6px;line-height:1.1;word-break:break-word}
+.tr-hero-meta{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:#a8a8a8}
+.tr-hero-go{display:inline-flex;align-items:center;gap:6px;color:#fff;font-weight:600}
+.tr-hero-go svg,.tr-row>svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.tr-row{display:flex;align-items:center;gap:16px;padding:14px 16px;cursor:pointer;transition:background .15s;color:#555}
+.tr-row:active{background:#0f0f0f}
+.tr-rank{width:26px;font-family:var(--font-display);font-size:15px;font-weight:700;color:#4a4a4a}
+.tr-main{flex:1;min-width:0}
+.tr-name{font-size:15px;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tr-count{font-size:12px;color:#7a7a7a;margin-top:2px}
+
+.ex-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.ex-tile{position:relative;aspect-ratio:1;background:#0f0f0f;overflow:hidden;cursor:pointer}
+.ex-tile img,.ex-tile video{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.ex-tile:active img,.ex-tile:active video{transform:scale(1.04)}
+.ex-tile-text{width:100%;height:100%;padding:10px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;line-height:1.4;color:#cfcfcf;overflow:hidden;border:1px solid #1a1a1a;box-sizing:border-box}
+.ex-tile-text span{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.ex-tile-meta{position:absolute;left:0;right:0;bottom:0;padding:18px 8px 6px;background:linear-gradient(transparent,rgba(0,0,0,.75));display:flex;align-items:center;gap:4px;font-size:11px;font-weight:600;color:#fff}
+.ex-tile-meta svg{width:12px;height:12px;fill:#fff}
+.ex-tile-badge{position:absolute;top:7px;right:7px;width:18px;height:18px}
+.ex-tile-badge svg{width:100%;height:100%;fill:#fff;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
+
+.ex-person{display:flex;align-items:center;gap:14px;padding:12px 16px;cursor:pointer;transition:background .15s}
+.ex-person:active{background:#0f0f0f}
+.ex-person .avatar{width:48px;height:48px;border:1px solid #2a2a2a}
+.ex-person-main{flex:1;min-width:0}
+.ex-person-name{font-size:14px;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ex-person-sub{font-size:12.5px;color:#7a7a7a;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ex-follow{flex:none;padding:8px 18px;border-radius:999px;border:1px solid #fff;background:#fff;color:#000;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s}
+.ex-follow.following{background:transparent;border-color:#333;color:#a8a8a8}
+
+.ex-empty{padding:70px 24px;text-align:center}
+.ex-empty-ico{width:64px;height:64px;border-radius:50%;border:1px solid #262626;margin:0 auto 16px;display:flex;align-items:center;justify-content:center}
+.ex-empty-ico svg{width:26px;height:26px;stroke:#7a7a7a;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ex-empty h4{font-size:16px;font-weight:600;margin-bottom:6px}
+.ex-empty p{font-size:13px;color:#7a7a7a;line-height:1.5}
+
+/* ═════════ Inner pages · monochrome ═════════ */
+:root{--ln:#1c1c1c;--mute:#8a8a8a;--dim:#5c5c5c;--tile:#0e0e0e}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+.pg-hdr{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding:20px 16px 14px}
+.pg-title{font-family:var(--font-display);font-size:28px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.pg-sub{font-size:13px;color:var(--mute);margin-top:7px;min-height:1em}
+.pg-sub:empty{display:none}
+.pg-link{background:none;border:none;color:var(--mute);font:600 13px var(--font-main);cursor:pointer;padding:6px 0;transition:color .15s}
+.pg-link:active{color:#fff}
+
+.ibtn{width:40px;height:40px;border-radius:50%;background:none;border:none;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;flex:none;transition:background .15s}
+.ibtn:active{background:#161616}
+.ibtn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.btn-w{height:44px;padding:0 20px;border-radius:12px;border:1px solid #fff;background:#fff;color:#000;font:600 14px var(--font-main);cursor:pointer;transition:opacity .15s,transform .1s,background .15s}
+.btn-w:active{transform:scale(.98)}
+.btn-w:disabled{opacity:.35;cursor:default}
+.btn-w.btn-o{background:transparent;color:#fff;border-color:#2a2a2a}
+
+.modal{background:#000}
+.modal-hdr{min-height:56px;padding:8px 12px;border-bottom:1px solid var(--ln);gap:8px}
+.modal-hdr-title{font-size:15px;font-weight:600}
+.sheet-act{background:#fff;color:#000;border:none;height:34px;padding:0 18px;border-radius:999px;font:600 13px var(--font-main);cursor:pointer;transition:opacity .15s}
+.sheet-act:disabled{opacity:.3;cursor:default}
+.sheet-body{padding:18px 16px 40px}
+
+/* messages list — WhatsApp-style chats page */
+.wa-hdr{display:flex;align-items:center;justify-content:space-between;padding:18px 16px 8px}
+.wa-hdr-title{font-family:var(--font-display);font-size:28px;font-weight:700;letter-spacing:-.03em}
+.wa-hdr-actions{display:flex;align-items:center;gap:4px}
+.msg-search{position:relative;margin:4px 16px 8px}
+.msg-search svg{position:absolute;left:14px;top:12px;width:18px;height:18px;stroke:var(--dim);fill:none;stroke-width:2;stroke-linecap:round;pointer-events:none}
+.msg-search input[type="text"]{height:42px;margin:0;padding:0 14px 0 42px;border-radius:20px;background:#1f1f1f;border:1px solid transparent;font-size:15px;color:#fff}
+.msg-search input[type="text"]::placeholder{color:#8a8a8a}
+.msg-search input[type="text"]:focus{border-color:#3a3a3a;background:#0d0d0d}
+.cv{display:flex;align-items:center;gap:14px;padding:11px 16px;cursor:pointer;transition:background .15s}
+.cv:active{background:#111}
+.cv .avatar{width:54px;height:54px}
+.cv-main{flex:1;min-width:0}
+.cv-name{font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff}
+.cv.unread .cv-name{font-weight:700}
+.cv-last{font-size:14px;color:var(--mute);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;gap:4px}
+.cv.unread .cv-last{color:#d8d8d8}
+.wa-tick{color:#8a8a8a;flex-shrink:0}
+.wa-tick.wa-tick-read{color:#53bdeb}
+.cv-side{display:flex;flex-direction:column;align-items:flex-end;gap:7px;flex:none}
+.cv-time{font-size:12.5px;color:var(--dim)}
+.cv.unread .cv-time{color:#25D366;font-weight:600}
+.cv-count{min-width:21px;height:21px;padding:0 6px;border-radius:11px;background:#25D366;color:#000;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+
+/* skeleton rows reuse .sk shimmer */
+.sk-row{display:flex;align-items:center;gap:14px;padding:12px 16px}
+.sk-row .sk-avatar{width:52px;height:52px}
+.sk-row .sk-lines{gap:9px}
+.sk-row .sk-thumb{width:44px;height:44px;border-radius:8px;flex:none}
+
+/* notifications */
+.nt-group{padding:20px 16px 8px;font-size:13px;font-weight:600;color:var(--mute)}
+.nt{display:flex;align-items:center;gap:14px;padding:12px 16px;cursor:pointer;position:relative;transition:background .15s}
+.nt:active{background:#0c0c0c}
+.nt.unread::before{content:"";position:absolute;left:5px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:#fff}
+.nt-ico{width:44px;height:44px;border-radius:50%;border:1px solid #242424;display:flex;align-items:center;justify-content:center;flex:none}
+.nt-ico svg{width:19px;height:19px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nt-main{flex:1;min-width:0}
+.nt-text{font-size:14px;line-height:1.4;color:#c8c8c8;word-break:break-word}
+.nt-text b{color:#fff;font-weight:600}
+.nt-time{font-size:12px;color:var(--dim);margin-top:3px}
+.nt-thumb{width:44px;height:44px;border-radius:8px;object-fit:cover;flex:none;background:var(--tile)}
+
+/* profile (own + other users) */
+.pf{padding:6px 16px 0}
+.pf-top{display:flex;align-items:center;gap:22px}
+.pf-av{width:86px;height:86px;border-radius:50%;object-fit:cover;background:var(--tile);border:1px solid #2a2a2a;flex:none}
+.pf-stats{flex:1;display:flex;justify-content:space-between;gap:6px}
+.pf-stat{text-align:center;min-width:0}
+.pf-stat b{display:block;font-family:var(--font-display);font-size:20px;font-weight:700;letter-spacing:-.02em}
+.pf-stat span{font-size:12px;color:var(--mute)}
+.pf-name{font-size:16px;font-weight:700;margin-top:16px}
+.pf-handle{font-size:13px;color:var(--mute);margin-top:2px}
+.pf-meta{font-size:13px;color:#c8c8c8;margin-top:10px;line-height:1.45}
+.pf-bio{font-size:14px;line-height:1.5;margin-top:8px;white-space:pre-wrap;word-break:break-word}
+.pf-name:empty,.pf-handle:empty,.pf-meta:empty,.pf-bio:empty{display:none}
+.pf-actions{display:flex;gap:8px;margin-top:18px}
+.pf-actions .btn-w{flex:1;height:40px;border-radius:10px;font-size:13.5px}
+.pf-tabs{display:flex;margin-top:22px;border-top:1px solid var(--ln)}
+.pf-tab{flex:1;height:46px;display:flex;align-items:center;justify-content:center;position:relative}
+.pf-tab::after{content:"";position:absolute;top:-1px;left:32%;right:32%;height:2px;background:#fff}
+.pf-tab svg{width:21px;height:21px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.pf-cell{position:relative;aspect-ratio:1;background:var(--tile);overflow:hidden;cursor:pointer}
+.pf-cell img,.pf-cell video{width:100%;height:100%;object-fit:cover;display:block}
+.pf-cell:active img,.pf-cell:active video{opacity:.8}
+.pf-cell-text{width:100%;height:100%;padding:10px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;line-height:1.4;color:#bdbdbd;border:1px solid #181818;box-sizing:border-box}
+.pf-cell-text span{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.pf-cell-badge{position:absolute;top:7px;right:7px;width:18px;height:18px}
+.pf-cell-badge svg{width:100%;height:100%;fill:#fff;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
+.pf-grid .ex-empty,.pf-empty{grid-column:1/-1}
+
+/* settings */
+.st-card{display:flex;align-items:center;gap:14px;margin:2px 16px 4px;padding:14px;border:1px solid var(--ln);border-radius:16px;cursor:pointer;transition:background .15s}
+.st-card:active{background:#0c0c0c}
+.st-card .avatar{width:48px;height:48px}
+.st-sec{padding:24px 16px 8px;font-size:13px;font-weight:600;color:var(--mute)}
+.st-list{margin:0 16px;border:1px solid var(--ln);border-radius:16px;overflow:hidden}
+.st-row{display:flex;align-items:center;gap:14px;padding:15px 16px;cursor:pointer;transition:background .15s}
+.st-row+.st-row{border-top:1px solid var(--ln)}
+.st-row:active{background:#0c0c0c}
+.st-row-main{flex:1;min-width:0}
+.st-row-t{font-size:15px;font-weight:500}
+.st-row-s{font-size:12.5px;color:var(--mute);margin-top:2px}
+.st-row .chev,.st-card .chev{width:16px;height:16px;stroke:var(--dim);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.st-foot{padding:28px 16px 12px;text-align:center;font-size:12px;color:var(--dim)}
+.tg{width:48px;height:28px;border-radius:14px;background:#1f1f1f;position:relative;transition:background .2s;flex:none}
+.tg::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#6a6a6a;transition:left .2s,background .2s}
+.tg.on{background:#fff}
+.tg.on::after{left:23px;background:#000}
+
+/* create post */
+.cr-drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;aspect-ratio:4/3;border:1px solid #232323;border-radius:20px;background:#0a0a0a;cursor:pointer;transition:border-color .2s}
+.cr-drop:active{border-color:#444}
+.cr-drop-ico{width:48px;height:48px;border-radius:50%;border:1px solid #2c2c2c;display:flex;align-items:center;justify-content:center;margin-bottom:6px}
+.cr-drop-ico svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cr-drop b{font-size:15px;font-weight:600}
+.cr-drop span{font-size:13px;color:var(--mute)}
+.cr-prev{position:relative;border-radius:20px;overflow:hidden;background:#0a0a0a}
+.cr-prev img,.cr-prev video{width:100%;max-height:380px;object-fit:cover;display:block}
+.cr-prev-x{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.65);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.cr-prev-x svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round}
+#postCaption{background:transparent;border:none;border-bottom:1px solid var(--ln);border-radius:0;padding:16px 0 14px;margin:14px 0 0;min-height:96px;font-size:16px;line-height:1.5;resize:none}
+#postCaption:focus{border-bottom-color:#555}
+#postCaption.need{border-bottom-color:#fff}
+.cr-label{font-size:13px;font-weight:600;color:var(--mute);margin:26px 0 10px}
+.cr-tagrow{display:flex;gap:8px}
+.cr-tagrow input[type="text"]{flex:1;margin:0;height:44px;border-radius:12px;background:#0a0a0a;border:1px solid #232323;padding:0 14px}
+.cr-tagrow .btn-w{height:44px;padding:0 18px}
+.cr-taglist{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.tag-chip{background:#111;border:1px solid #262626;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px}
+.tag-chip button{color:var(--mute);font-size:16px}
+
+/* form fields in sheets */
+.fld{margin-bottom:18px}
+.fld label{display:block;font-size:12.5px;font-weight:600;color:var(--mute);margin-bottom:8px}
+.fld input,.fld textarea{margin:0;background:#0a0a0a;border:1px solid #232323;border-radius:12px;padding:13px 14px;font-size:15px}
+.fld input:focus,.fld textarea:focus{border-color:#555}
+.fld textarea{min-height:96px;resize:none}
+.ep-photo{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:26px}
+.ep-photo img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:1px solid #2a2a2a;background:var(--tile)}
+.ep-photo .pg-link{color:#fff}
+
+/* chat panel */
+.cp-id{display:flex;align-items:center;gap:10px;flex:1;min-width:0;justify-content:center}
+.cp-id .avatar{width:34px;height:34px}
+.cp-name{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chat-messages-area{padding:16px;gap:2px}
+.msg-row{display:flex;flex-direction:column;align-items:flex-start;max-width:78%;align-self:flex-start}
+.msg-row.out{align-items:flex-end;align-self:flex-end}
+.msg-bubble{max-width:100%;padding:10px 15px;border-radius:20px;font-size:15px;line-height:1.4;border:none;word-break:break-word}
+.msg-incoming{background:#161616;border-bottom-left-radius:6px}
+.msg-outgoing{background:#fff;color:#000;border-bottom-right-radius:6px}
+.msg-time{font-size:11px;color:var(--dim);margin:4px 4px 12px;text-align:left}
+.msg-row.out .msg-time{text-align:right}
+.cp-empty{margin:auto;text-align:center;color:var(--mute);font-size:14px;padding:40px 0}
+.chat-input-row{padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--ln);gap:10px}
+.chat-input-row input{height:44px;margin:0;border-radius:22px;background:#0f0f0f;border:1px solid #1f1f1f;padding:0 18px;font-size:15px}
+.chat-input-row input:focus{border-color:#3a3a3a}
+.send-btn{width:44px;height:44px;background:#fff;color:#000;border:none;transition:transform .1s}
+.send-btn:active{transform:scale(.94)}
+.send-btn svg{width:20px;height:20px;stroke:#000;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+@media(prefers-reduced-motion:reduce){.tg::after,.btn-w,.cr-type{transition:none}}
+</style>
 </body>
 </html>
